@@ -1,0 +1,72 @@
+{
+  "initial_usd": 100.0,
+  "cash": 100.0,
+  "position": null,
+  "equity": 100.0,
+  "peak": 100.0,
+  "drawdown": 0.0,
+  "max_drawdown": 0.0,
+  "day": "2026-12-02",
+  "day_start_equity": 100.0,
+  "started_at": "2026-12-02T21:37:13.641336+00:00",
+  "last_bar": 1796241600000,
+  "trades": [],
+  "runs": [
+    {
+      "at": "2026-12-02T21:37:13.641336+00:00",
+      "local_day": "2026-12-02",
+      "bar_open_ms": 1796241600000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": false,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 59220.28,
+          "ema50": 59945.256527825484,
+          "rsi14": 45.358625956572666,
+          "volume_ratio": 0.5729345327656282,
+          "breakout": -0.01799409228317872,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1660.48,
+          "ema50": 1673.893407543233,
+          "rsi14": 49.71084678803455,
+          "volume_ratio": 0.6795225686966777,
+          "breakout": -0.014454100136592651,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 71.8,
+          "ema50": 72.47428285340324,
+          "rsi14": 49.2762117321561,
+          "volume_ratio": 0.5839500102500765,
+          "breakout": -0.017084745762711906,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 562.38,
+          "ema50": 562.8587335359268,
+          "rsi14": 53.067932726822306,
+          "volume_ratio": 0.5133003272934761,
+          "breakout": -0.01495603725951078,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.9348,
+          "ema50": 0.9442165976120955,
+          "rsi14": 46.210620316156074,
+          "volume_ratio": 1.5001831527905356,
+          "breakout": -0.017756423647378283,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": "not connected",
+      "fundamentals": "not connected",
+      "whales": "not connected",
+      "alerts": "sampled hourly; not continuous"
+    }
+  ]
+}

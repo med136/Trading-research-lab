@@ -1,0 +1,36 @@
+name: Crypto paper trading hourly
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9 * * * *'
+  push:
+    paths:
+      - 'crypto-paper/engine.py'
+      - 'crypto-paper/test_engine.py'
+      - '.github/workflows/crypto-paper.yml'
+permissions:
+  contents: write
+concurrency:
+  group: crypto-paper-single-writer
+  cancel-in-progress: false
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Python tests
+        run: python -m unittest discover -s crypto-paper -v
+      - name: Simulate at observed public quote
+        run: python crypto-paper/engine.py
+      - name: Persist ledger
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add crypto-paper/state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "paper: append observed market run [skip ci]"
+            git push origin HEAD:main
+          fi

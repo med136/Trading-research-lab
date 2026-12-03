@@ -6,10 +6,10 @@
   "peak": 100.0,
   "drawdown": 0.0,
   "max_drawdown": 0.0,
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1796241600000,
+  "last_bar": 1796299200000,
   "trades": [],
   "runs": [
     {
@@ -59,6 +59,62 @@
           "rsi14": 46.210620316156074,
           "volume_ratio": 1.5001831527905356,
           "breakout": -0.017756423647378283,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": "not connected",
+      "fundamentals": "not connected",
+      "whales": "not connected",
+      "alerts": "sampled hourly; not continuous"
+    },
+    {
+      "at": "2026-12-03T13:14:11.094470+00:00",
+      "local_day": "2026-12-03",
+      "bar_open_ms": 1796299200000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 52227.17,
+          "ema50": 58246.69203117297,
+          "rsi14": 10.097102911651831,
+          "volume_ratio": 4.426651513860571,
+          "breakout": -0.14560522982999136,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1530.25,
+          "ema50": 1636.377016354344,
+          "rsi14": 18.015211490555387,
+          "volume_ratio": 4.026327392499008,
+          "breakout": -0.10352054143908818,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 64.09,
+          "ema50": 70.35573091683989,
+          "rsi14": 12.632555309575395,
+          "volume_ratio": 3.4650531820071917,
+          "breakout": -0.13092953112146966,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 508.81,
+          "ema50": 551.787554643638,
+          "rsi14": 11.970374981837566,
+          "volume_ratio": 4.773718971821743,
+          "breakout": -0.11176543188109389,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.8659,
+          "ema50": 0.9251684734798407,
+          "rsi14": 12.346802756320358,
+          "volume_ratio": 5.631416933444401,
+          "breakout": -0.09091872417081703,
           "signal": false
         }
       },

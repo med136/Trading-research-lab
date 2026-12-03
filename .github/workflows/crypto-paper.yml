@@ -2,7 +2,8 @@ name: Crypto paper trading hourly
 on:
   workflow_dispatch:
   schedule:
-    - cron: '9 * * * *'
+    # Primary and fallback; engine processes each completed hourly bar only once.
+    - cron: '9,39 * * * *'
   push:
     paths:
       - 'crypto-paper/engine.py'

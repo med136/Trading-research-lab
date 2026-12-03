@@ -6,8 +6,7 @@ on:
     - cron: '9,39 * * * *'
   push:
     paths:
-      - 'crypto-paper/engine.py'
-      - 'crypto-paper/test_engine.py'
+      - 'crypto-paper/*.py'
       - '.github/workflows/crypto-paper.yml'
 permissions:
   contents: write

@@ -3,6 +3,7 @@ import json, math, os, random, statistics, sys, urllib.request
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
+from skill_context import collect, historical, risk_gate
 
 ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "state.json"
@@ -17,7 +18,7 @@ def api(endpoint):
     with urllib.request.urlopen(req, timeout=20) as response:
         return json.load(response)
 def market(symbol, now):
-    rows = api("klines?symbol="+symbol+"&interval=1h&limit=250")
+    rows = api("klines?symbol="+symbol+"&interval=1h&limit=1000")
     cutoff = int(now.timestamp()*1000)
     rows = [r for r in rows if int(r[6]) < cutoff]
     bars = [(int(r[0]), *map(float, r[1:6])) for r in rows]
@@ -75,7 +76,7 @@ def initial(now):
     return {"initial_usd":100.0,"cash":100.0,"position":None,"equity":100.0,"peak":100.0,
       "drawdown":0.0,"max_drawdown":0.0,"day":now.astimezone(ZoneInfo("Africa/Casablanca")).date().isoformat(),
       "day_start_equity":100.0,"started_at":now.isoformat(),"last_bar":None,"trades":[],"runs":[]}
-def step(state, data, errors, now):
+def step(state, data, errors, now, context=None):
     stamp=now.isoformat(); day=now.astimezone(ZoneInfo("Africa/Casablanca")).date().isoformat()
     bar=int(now.timestamp()*1000)//HOUR*HOUR-HOUR
     if state["last_bar"] is not None and bar<=state["last_bar"]: return state
@@ -86,7 +87,7 @@ def step(state, data, errors, now):
     if day!=state["day"] and equity is not None:
         state["day"]=day; state["day_start_equity"]=equity
     gap=state["last_bar"] is not None and bar-state["last_bar"]!=HOUR
-    action="WAIT"; diagnostic=None
+    action="WAIT"; diagnostic=None; risk_checks={}; alerts=[]
     if pos and pos["symbol"] in data:
         q=data[pos["symbol"]][1]
         reason="stop" if q<=pos["stop"] else "target" if q>=pos["target"] else None
@@ -96,6 +97,7 @@ def step(state, data, errors, now):
             fill=q*(1-SLIP); gross=pos["qty"]*fill; fee=gross*FEE; proceeds=gross-fee
             state["trades"].append({"at":stamp,"side":"SELL","symbol":pos["symbol"],"price":fill,"qty":pos["qty"],"fee":fee,"net_pnl":proceeds-pos["cost"],"reason":reason})
             cash+=proceeds; pos=None; equity=cash; action="SELL"
+            alerts.append({"type":"EXIT","symbol":state["trades"][-1]["symbol"],"reason":reason,"at":stamp})
     if action=="WAIT" and not pos and not gap and not errors and state["last_bar"] is not None and equity is not None and day==state["day"] and equity>state["day_start_equity"]*.98:
         candidates=sorted((s for s in marks if marks[s]["signal"]),key=lambda s:(-marks[s]["volume_ratio"],s))
         for s in candidates:
@@ -103,26 +105,32 @@ def step(state, data, errors, now):
             if abs(q/bars[-1][4]-1)>.005: continue
             p=plan(cash,equity,q)
             if not p: continue
+            risk_checks[s]=risk_gate(p,cash,equity,state["day_start_equity"],FEE,SLIP)
+            if risk_checks[s]!="PASS": continue
             diagnostic=time_machine(bars,q,p)
+            diagnostic["historical"]=historical(bars,scan,plan,FEE,SLIP)
             pos={"symbol":s,**p,"opened_at":stamp}
             cash-=p["cost"]; equity=cash+p["qty"]*q*(1-SLIP)*(1-FEE)
             state["trades"].append({"at":stamp,"side":"BUY","symbol":s,"price":p["entry"],"qty":p["qty"],"fee":p["qty"]*p["entry"]*FEE,"stop":p["stop"],"target":p["target"],"planned_risk":p["planned_risk"]})
-            action="BUY"; break
+            action="BUY"; alerts.append({"type":"ENTRY","symbol":s,"stop":p["stop"],"target":p["target"],"at":stamp}); break
     state.update(cash=cash,position=pos,equity=equity,last_bar=bar)
     if equity is not None:
         state["peak"]=max(state["peak"],equity)
         state["drawdown"]=1-equity/state["peak"]
         state["max_drawdown"]=max(state["max_drawdown"],state["drawdown"])
     state["runs"].append({"at":stamp,"local_day":day,"bar_open_ms":bar,"action":action,"equity":equity,"data_errors":errors,"missed_bar_gap":gap,
-       "marks":marks,"monte_carlo":diagnostic,"news":"not connected","fundamentals":"not connected","whales":"not connected","alerts":"sampled hourly; not continuous"})
+       "marks":marks,"monte_carlo":diagnostic,"news":context.get("news",{}) if context else "not collected","fundamentals":context.get("fundamentals",{}) if context else "not collected","whales":context.get("whales",{}) if context else "not collected","fresh_news":context.get("fresh_news",[]) if context else [],"risk_checks":risk_checks,"alerts":alerts,"alert_mode":"sampled hourly; not continuous","context_policy":"advisory only; no inferred sentiment or wallet identity"})
     return state
 def main():
     now=utc(); s=json.loads(STATE.read_text()) if STATE.exists() else initial(now)
+    context=collect(now,s.get("latest_skill_context"))
+    s["latest_skill_context"]=context
+    now=utc()
     data={}; errors={}
     for symbol in SYMBOLS:
         try: data[symbol]=market(symbol,now)
         except Exception as e: errors[symbol]=str(e)
-    s=step(s,data,errors,now)
+    s=step(s,data,errors,now,context)
     tmp=STATE.with_suffix(".tmp"); tmp.write_text(json.dumps(s,indent=2,allow_nan=False)+"\n"); os.replace(tmp,STATE)
     print(json.dumps(s["runs"][-1] if s["runs"] else {},indent=2))
 if __name__=="__main__": main()

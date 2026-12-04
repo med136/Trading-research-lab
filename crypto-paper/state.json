@@ -9,7 +9,7 @@
   "day": "2026-12-04",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1796367600000,
+  "last_bar": 1796400000000,
   "trades": [],
   "runs": [
     {
@@ -585,6 +585,566 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-04T17:24:58.015564+00:00",
+      "local_day": "2026-12-04",
+      "bar_open_ms": 1796400000000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 50566.38,
+          "ema50": 53951.243214037604,
+          "rsi14": 37.1028296349765,
+          "volume_ratio": 0.5109486233471262,
+          "breakout": -0.07100980851507888,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1552.97,
+          "ema50": 1596.5478475904695,
+          "rsi14": 41.988650520870934,
+          "volume_ratio": 0.6959762892319384,
+          "breakout": -0.0655795795795796,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 64.54,
+          "ema50": 68.0497463935791,
+          "rsi14": 32.112040700498895,
+          "volume_ratio": 0.7240140729696448,
+          "breakout": -0.09351198871650224,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 493.75,
+          "ema50": 522.3144419603092,
+          "rsi14": 34.91991349641155,
+          "volume_ratio": 1.219223104211874,
+          "breakout": -0.06211215377629775,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7964,
+          "ema50": 0.8653918687509873,
+          "rsi14": 28.1642109930242,
+          "volume_ratio": 0.9136108706579212,
+          "breakout": -0.09140394647312311,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+                "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T17:02:57+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+                "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T16:00:00+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+                "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T13:49:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T13:27:41+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+                "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T13:01:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
+                "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T12:38:40+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
+                "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T10:54:21+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+                "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T09:40:24+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+                "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T07:52:32+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
+                "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T07:17:55+00:00",
+                "symbols": [
+                  "ETHUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+                "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+                "published": "2026-12-04T17:11:04+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+                "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+                "published": "2026-12-04T15:10:31+00:00",
+                "symbols": [
+                  "ETHUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+                "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+                "published": "2026-12-04T13:32:32+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+                "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+                "published": "2026-12-04T12:17:26+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+                "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+                "published": "2026-12-04T11:55:07+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+                "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+                "published": "2026-12-04T11:20:46+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+                "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+                "published": "2026-12-04T11:01:10+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+                "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+                "published": "2026-12-04T11:00:12+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+                "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+                "published": "2026-12-04T10:45:01+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+                "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+                "published": "2026-12-04T10:27:10+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
+                "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+                "published": "2026-12-04T09:41:21+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+                "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+                "published": "2026-12-04T06:48:07+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
+                "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+                "published": "2026-12-04T06:05:43+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-04T17:20:05Z",
+            "market_cap_usd": 1018379373939.0,
+            "volume_24h_usd": 61897665101.535255,
+            "circulating_supply": null,
+            "total_supply": 20121141.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.060780556524942804,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-04T17:21:05Z",
+            "market_cap_usd": 189660344622.0,
+            "volume_24h_usd": 16902887699.1259,
+            "circulating_supply": null,
+            "total_supply": 120232214.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.08912188645873217,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-04T17:24:08Z",
+            "market_cap_usd": 38281491077.0,
+            "volume_24h_usd": 4004960379.251547,
+            "circulating_supply": null,
+            "total_supply": 638710680.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.10461871433366861,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-04T17:20:05Z",
+            "market_cap_usd": 64999446211.0,
+            "volume_24h_usd": 951484286.3382984,
+            "circulating_supply": null,
+            "total_supply": 131509343.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.014638344506037909,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-04T17:21:05Z",
+            "market_cap_usd": 50593519058.0,
+            "volume_24h_usd": 2871500818.2657747,
+            "circulating_supply": null,
+            "total_supply": 99985583260.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.056756297480985846,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796405068888,
+            "last_ms": 1796405097371,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 69251.377317,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796404986713,
+            "last_ms": 1796405097168,
+            "threshold_usdt": 100000,
+            "large_count": 1,
+            "taker_buy_usdt": 115678.339704,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 115678.339704,
+            "largest_usdt": 115678.339704,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796404772321,
+            "last_ms": 1796405097348,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 31503.546599999998,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796404831345,
+            "last_ms": 1796405097173,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 26359.16391,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796404772339,
+            "last_ms": 1796405097212,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 37558.4951,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+          "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T17:02:57+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+          "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T16:00:00+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+          "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T13:49:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+          "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T13:01:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
+          "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T12:38:40+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
+          "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T10:54:21+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+          "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-04T09:40:24+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+          "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+          "published": "2026-12-04T17:11:04+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+          "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+          "published": "2026-12-04T15:10:31+00:00",
+          "symbols": [
+            "ETHUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+          "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+          "published": "2026-12-04T13:32:32+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+          "published": "2026-12-04T12:17:26+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+          "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+          "published": "2026-12-04T11:55:07+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+          "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+          "published": "2026-12-04T11:20:46+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+          "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+          "published": "2026-12-04T11:01:10+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+          "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+          "published": "2026-12-04T11:00:12+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+          "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+          "published": "2026-12-04T10:45:01+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+          "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+          "published": "2026-12-04T10:27:10+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
+          "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+          "published": "2026-12-04T09:41:21+00:00",
+          "symbols": [],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -594,6 +1154,68 @@
         "data": {
           "source": "https://cointelegraph.com/rss",
           "headlines": [
+            {
+              "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+              "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T17:02:57+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+              "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T16:00:00+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+              "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T13:49:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Here\u2019s what happened in crypto today",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T13:27:41+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+              "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T13:01:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
+              "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T12:38:40+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
+              "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T10:54:21+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+              "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-04T09:40:24+00:00",
+              "symbols": [],
+              "tags": []
+            },
             {
               "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
               "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -611,59 +1233,6 @@
                 "ETHUSDT"
               ],
               "tags": []
-            },
-            {
-              "title": "Here\u2019s what happened in crypto today",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T06:00:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
-              "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T04:52:59+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Trump signs law making data centers pay their own grid costs",
-              "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T00:37:19+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
-              "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-03T22:27:13+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-              "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-03T22:10:02+00:00",
-              "symbols": [],
-              "tags": [
-                "regulatory"
-              ]
-            },
-            {
-              "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-              "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-03T21:58:24+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing",
-              "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-03T21:09:19+00:00",
-              "symbols": [],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -674,6 +1243,91 @@
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
           "headlines": [
+            {
+              "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+              "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+              "published": "2026-12-04T17:11:04+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+              "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+              "published": "2026-12-04T15:10:31+00:00",
+              "symbols": [
+                "ETHUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+              "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+              "published": "2026-12-04T13:32:32+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+              "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+              "published": "2026-12-04T12:17:26+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+              "published": "2026-12-04T11:55:07+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+              "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+              "published": "2026-12-04T11:20:46+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+              "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+              "published": "2026-12-04T11:01:10+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+              "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+              "published": "2026-12-04T11:00:12+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+              "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+              "published": "2026-12-04T10:45:01+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+              "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+              "published": "2026-12-04T10:27:10+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
+              "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+              "published": "2026-12-04T09:41:21+00:00",
+              "symbols": [],
+              "tags": []
+            },
             {
               "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
               "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
@@ -691,33 +1345,6 @@
                 "BTCUSDT"
               ],
               "tags": []
-            },
-            {
-              "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-              "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-              "published": "2026-12-04T04:53:55+00:00",
-              "symbols": [
-                "XRPUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-              "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-              "published": "2026-12-04T04:16:22+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-              "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-              "published": "2026-12-03T21:42:27+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -729,14 +1356,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-04T08:19:05Z",
-          "market_cap_usd": 1013866950174.0,
-          "volume_24h_usd": 82588137648.08482,
+          "asof": "2026-12-04T17:20:05Z",
+          "market_cap_usd": 1018379373939.0,
+          "volume_24h_usd": 61897665101.535255,
           "circulating_supply": null,
-          "total_supply": 20121034.0,
+          "total_supply": 20121141.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.08145855591200703,
+          "volume_to_cap": 0.060780556524942804,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -744,14 +1371,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-04T08:19:05Z",
-          "market_cap_usd": 188406619113.0,
-          "volume_24h_usd": 21950092628.87923,
+          "asof": "2026-12-04T17:21:05Z",
+          "market_cap_usd": 189660344622.0,
+          "volume_24h_usd": 16902887699.1259,
           "circulating_supply": null,
           "total_supply": 120232214.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.11650382949504708,
+          "volume_to_cap": 0.08912188645873217,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -759,14 +1386,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-04T08:20:05Z",
-          "market_cap_usd": 39441713759.0,
-          "volume_24h_usd": 5430287979.631427,
+          "asof": "2026-12-04T17:24:08Z",
+          "market_cap_usd": 38281491077.0,
+          "volume_24h_usd": 4004960379.251547,
           "circulating_supply": null,
-          "total_supply": 638649821.0,
+          "total_supply": 638710680.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.13767880404010888,
+          "volume_to_cap": 0.10461871433366861,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -774,14 +1401,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-04T08:22:06Z",
-          "market_cap_usd": 65884219953.0,
-          "volume_24h_usd": 1136989884.7625015,
+          "asof": "2026-12-04T17:20:05Z",
+          "market_cap_usd": 64999446211.0,
+          "volume_24h_usd": 951484286.3382984,
           "circulating_supply": null,
-          "total_supply": 131509373.0,
+          "total_supply": 131509343.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.017257393129547546,
+          "volume_to_cap": 0.014638344506037909,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -789,14 +1416,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-04T08:21:06Z",
-          "market_cap_usd": 52320548706.0,
-          "volume_24h_usd": 3494943739.277396,
+          "asof": "2026-12-04T17:21:05Z",
+          "market_cap_usd": 50593519058.0,
+          "volume_24h_usd": 2871500818.2657747,
           "circulating_supply": null,
           "total_supply": 99985583260.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.06679868284478836,
+          "volume_to_cap": 0.056756297480985846,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -807,14 +1434,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796372571334,
-          "last_ms": 1796372589668,
+          "first_ms": 1796405068888,
+          "last_ms": 1796405097371,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 45157.856835000006,
+          "largest_usdt": 69251.377317,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -823,14 +1450,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796372571224,
-          "last_ms": 1796372589491,
+          "first_ms": 1796404986713,
+          "last_ms": 1796405097168,
           "threshold_usdt": 100000,
-          "large_count": 0,
-          "taker_buy_usdt": 0,
+          "large_count": 1,
+          "taker_buy_usdt": 115678.339704,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 0,
-          "largest_usdt": 43820.240727000004,
+          "net_taker_usdt": 115678.339704,
+          "largest_usdt": 115678.339704,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -839,14 +1466,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796372434496,
-          "last_ms": 1796372589486,
+          "first_ms": 1796404772321,
+          "last_ms": 1796405097348,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 18945.054699999997,
+          "largest_usdt": 31503.546599999998,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -855,14 +1482,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796372450981,
-          "last_ms": 1796372589507,
+          "first_ms": 1796404831345,
+          "last_ms": 1796405097173,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 21878.3727,
+          "largest_usdt": 26359.16391,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -871,126 +1498,157 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796372404470,
-          "last_ms": 1796372589344,
+          "first_ms": 1796404772339,
+          "last_ms": 1796405097212,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 27855.569900000002,
+          "largest_usdt": 37558.4951,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
-        "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T07:52:32+00:00",
+        "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
+        "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T17:02:57+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Ethereum\u2019s next post-quantum test puts 65,536 validators on the clock",
-        "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T07:17:55+00:00",
+        "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
+        "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T16:00:00+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
+        "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T13:49:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
+        "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T13:01:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
+        "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T12:38:40+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Bitcoin price tags $50K as developers pledge January quantum \u2018proposals\u2019",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T10:54:21+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "Hardware wallet implants may share a source, Mark Karpel\u00e8s says",
+        "url": "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-04T09:40:24+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+        "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+        "published": "2026-12-04T17:11:04+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+        "published": "2026-12-04T15:10:31+00:00",
         "symbols": [
           "ETHUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid \u2018cryptographic war mode\u2019",
-        "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T04:52:59+00:00",
+        "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+        "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+        "published": "2026-12-04T13:32:32+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+        "published": "2026-12-04T12:17:26+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+        "published": "2026-12-04T11:55:07+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Trump signs law making data centers pay their own grid costs",
-        "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T00:37:19+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Metaplanet expands to US and plunges 15%, Nvidia\u2019s Chinese chips: Asia Express",
-        "url": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-03T22:27:13+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
-        "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-03T22:10:02+00:00",
-        "symbols": [],
-        "tags": [
-          "regulatory"
-        ]
-      },
-      {
-        "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-        "url": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-03T21:58:24+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Coinbase declares \u2018Code Red\u2019 as quantum fears could reshape crypto investing",
-        "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-03T21:09:19+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
-        "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
-        "published": "2026-12-04T06:48:07+00:00",
+        "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+        "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+        "published": "2026-12-04T11:20:46+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
-        "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
-        "published": "2026-12-04T06:05:43+00:00",
+        "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+        "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+        "published": "2026-12-04T11:01:10+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Live updates: Bitcoin holds near multi-year lows as quantum threat remains in focus",
+        "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+        "published": "2026-12-04T11:00:12+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-        "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
-        "published": "2026-12-04T04:53:55+00:00",
-        "symbols": [
-          "XRPUSDT"
-        ],
+        "title": "MakerDAO co-founder Rune Christensen leaves Sky board 3 days after saying he would stay",
+        "url": "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+        "published": "2026-12-04T10:45:01+00:00",
+        "symbols": [],
         "tags": []
       },
       {
-        "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
-        "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-        "published": "2026-12-04T04:16:22+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
+        "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+        "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+        "published": "2026-12-04T10:27:10+00:00",
+        "symbols": [],
         "tags": []
       },
       {
-        "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
-        "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
-        "published": "2026-12-03T21:42:27+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
+        "title": "Hyperliquid says its main blockchain is \u2018well-positioned to move to post-quantum\u2019",
+        "url": "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum",
+        "published": "2026-12-04T09:41:21+00:00",
+        "symbols": [],
         "tags": []
       }
     ],
@@ -1027,8 +1685,26 @@
       "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
       "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
       "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
-      "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027"
+      "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+      "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/hardware-wallet-implants-source-mark-karpeles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+      "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+      "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+      "https://www.coindesk.com/business/2026/12/04/makerdao-co-founder-rune-christensen-leaves-sky-board-3-days-after-saying-he-would-stay",
+      "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+      "https://www.coindesk.com/business/2026/12/04/hyperliquid-says-its-main-blockchain-is-well-positioned-to-move-to-post-quantum"
     ],
-    "observed_at": "2026-12-04T08:23:10.338807+00:00"
+    "observed_at": "2026-12-04T17:24:58.015479+00:00"
   }
 }

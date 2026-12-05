@@ -9,7 +9,7 @@
   "day": "2026-12-05",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1796425200000,
+  "last_bar": 1796454000000,
   "trades": [],
   "runs": [
     {
@@ -1684,6 +1684,365 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-05T08:25:13.736833+00:00",
+      "local_day": "2026-12-05",
+      "bar_open_ms": 1796454000000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 44874.88,
+          "ema50": 50244.246473487845,
+          "rsi14": 29.90000762151689,
+          "volume_ratio": 0.5172178947068653,
+          "breakout": -0.1501777593639705,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1405.9,
+          "ema50": 1523.6268739442696,
+          "rsi14": 32.41300109758599,
+          "volume_ratio": 0.5396508079715479,
+          "breakout": -0.1177630220230681,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 57.48,
+          "ema50": 63.62743803689006,
+          "rsi14": 34.21629178854653,
+          "volume_ratio": 0.37266877220695505,
+          "breakout": -0.14115898959881135,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 443.68,
+          "ema50": 487.87286372460585,
+          "rsi14": 33.53024548266987,
+          "volume_ratio": 0.4395370223015427,
+          "breakout": -0.13463414634146342,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7491,
+          "ema50": 0.8100975191305486,
+          "rsi14": 38.60834719716933,
+          "volume_ratio": 0.35148186994497294,
+          "breakout": -0.10422906433449142,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+                "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-05T07:46:00+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+                "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T22:46:06+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T22:28:34+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+                "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T21:48:33+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
+                "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T21:18:52+00:00",
+                "symbols": [
+                  "BNBUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
+                "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-04T20:39:45+00:00",
+                "symbols": [
+                  "SOLUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+                "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+                "published": "2026-12-05T02:11:09+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+                "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+                "published": "2026-12-05T01:33:03+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+                "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
+                "published": "2026-12-04T23:59:34+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": [
+                  "regulatory"
+                ]
+              },
+              {
+                "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+                "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
+                "published": "2026-12-04T23:51:40+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
+                "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
+                "published": "2026-12-04T23:08:22+00:00",
+                "symbols": [],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-05T08:21:05Z",
+            "market_cap_usd": 904617993718.0,
+            "volume_24h_usd": 75444457813.25098,
+            "circulating_supply": null,
+            "total_supply": 20121416.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.08339924513680363,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-05T08:24:06Z",
+            "market_cap_usd": 172146988264.0,
+            "volume_24h_usd": 25202508193.7624,
+            "circulating_supply": null,
+            "total_supply": 120232214.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.14640109854906386,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-05T08:20:05Z",
+            "market_cap_usd": 34259232536.0,
+            "volume_24h_usd": 6550774345.822988,
+            "circulating_supply": null,
+            "total_supply": 638710312.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.19121194086701615,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-05T08:21:05Z",
+            "market_cap_usd": 58412832755.0,
+            "volume_24h_usd": 1588848532.1043477,
+            "circulating_supply": null,
+            "total_supply": 131509169.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.02720033350836501,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-05T08:24:06Z",
+            "market_cap_usd": 47659544546.0,
+            "volume_24h_usd": 4087763846.13735,
+            "circulating_supply": null,
+            "total_supply": 99985583260.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.08577009883491282,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796459079284,
+            "last_ms": 1796459113216,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 41563.215465400004,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796459069085,
+            "last_ms": 1796459113004,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 97725.498486,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796458797338,
+            "last_ms": 1796459113224,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 99331.08496,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796459049154,
+            "last_ms": 1796459113178,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 22934.1508,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796458729478,
+            "last_ms": 1796459113299,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 32641.668239999995,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+          "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-05T07:46:00+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+          "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+          "published": "2026-12-05T02:11:09+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+          "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+          "published": "2026-12-05T01:33:03+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -1693,6 +2052,15 @@
         "data": {
           "source": "https://cointelegraph.com/rss",
           "headlines": [
+            {
+              "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+              "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-05T07:46:00+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
             {
               "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
               "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1733,77 +2101,6 @@
                 "SOLUSDT"
               ],
               "tags": []
-            },
-            {
-              "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-              "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T20:15:03+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
-              "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T19:52:10+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "CFTC sets out public-interest test for prediction markets",
-              "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T17:48:49+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-              "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T17:18:57+00:00",
-              "symbols": [],
-              "tags": [
-                "macro"
-              ]
-            },
-            {
-              "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-              "url": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T17:02:57+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-              "url": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T16:00:00+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Hyperliquid\u2019s post-quantum technical proposal expected in Q1 2027",
-              "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T13:49:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "BlackRock says L2 fee sharing may improve Ether value accrual",
-              "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T13:01:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Gemini eyes switch to Amazon after Cloudflare CEO\u2019s crypto warning",
-              "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-04T12:38:40+00:00",
-              "symbols": [],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -1814,6 +2111,24 @@
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
           "headlines": [
+            {
+              "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+              "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+              "published": "2026-12-05T02:11:09+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+              "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+              "published": "2026-12-05T01:33:03+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
             {
               "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
               "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
@@ -1840,56 +2155,6 @@
               "published": "2026-12-04T23:08:22+00:00",
               "symbols": [],
               "tags": []
-            },
-            {
-              "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
-              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-              "published": "2026-12-04T20:22:40+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": [
-                "liquidity"
-              ]
-            },
-            {
-              "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
-              "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
-              "published": "2026-12-04T17:11:04+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-              "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-              "published": "2026-12-04T16:40:07+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-              "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-              "published": "2026-12-04T15:10:31+00:00",
-              "symbols": [
-                "ETHUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
-              "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-              "published": "2026-12-04T13:32:32+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
-              "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
-              "published": "2026-12-04T12:17:26+00:00",
-              "symbols": [],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -1901,14 +2166,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-05T00:05:05Z",
-          "market_cap_usd": 908846114412.0,
-          "volume_24h_usd": 69482920863.8332,
+          "asof": "2026-12-05T08:21:05Z",
+          "market_cap_usd": 904617993718.0,
+          "volume_24h_usd": 75444457813.25098,
           "circulating_supply": null,
-          "total_supply": 20121269.0,
+          "total_supply": 20121416.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.07645179944328294,
+          "volume_to_cap": 0.08339924513680363,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -1916,14 +2181,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-05T00:08:05Z",
-          "market_cap_usd": 172228859849.0,
-          "volume_24h_usd": 21746786972.054813,
+          "asof": "2026-12-05T08:24:06Z",
+          "market_cap_usd": 172146988264.0,
+          "volume_24h_usd": 25202508193.7624,
           "circulating_supply": null,
           "total_supply": 120232214.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.12626679983320507,
+          "volume_to_cap": 0.14640109854906386,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -1931,14 +2196,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-05T00:06:06Z",
-          "market_cap_usd": 33677266082.0,
-          "volume_24h_usd": 5605965577.089683,
+          "asof": "2026-12-05T08:20:05Z",
+          "market_cap_usd": 34259232536.0,
+          "volume_24h_usd": 6550774345.822988,
           "circulating_supply": null,
-          "total_supply": 638710497.0,
+          "total_supply": 638710312.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.16646142128757857,
+          "volume_to_cap": 0.19121194086701615,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -1946,14 +2211,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-05T00:05:05Z",
-          "market_cap_usd": 56368827733.0,
-          "volume_24h_usd": 1180031314.0487695,
+          "asof": "2026-12-05T08:21:05Z",
+          "market_cap_usd": 58412832755.0,
+          "volume_24h_usd": 1588848532.1043477,
           "circulating_supply": null,
-          "total_supply": 131509299.0,
+          "total_supply": 131509169.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.020934111307728043,
+          "volume_to_cap": 0.02720033350836501,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -1961,14 +2226,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-05T00:06:06Z",
-          "market_cap_usd": 46147475798.0,
-          "volume_24h_usd": 3435313137.0506887,
+          "asof": "2026-12-05T08:24:06Z",
+          "market_cap_usd": 47659544546.0,
+          "volume_24h_usd": 4087763846.13735,
           "circulating_supply": null,
           "total_supply": 99985583260.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.0744420594549523,
+          "volume_to_cap": 0.08577009883491282,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -1979,14 +2244,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796429426871,
-          "last_ms": 1796429438298,
+          "first_ms": 1796459079284,
+          "last_ms": 1796459113216,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 80812.2754056,
+          "largest_usdt": 41563.215465400004,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -1995,14 +2260,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796429419311,
-          "last_ms": 1796429438289,
+          "first_ms": 1796459069085,
+          "last_ms": 1796459113004,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 60796.25819,
+          "largest_usdt": 97725.498486,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2011,14 +2276,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796429382805,
-          "last_ms": 1796429438299,
+          "first_ms": 1796458797338,
+          "last_ms": 1796459113224,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 63932.13294,
+          "largest_usdt": 99331.08496,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2027,14 +2292,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796429401575,
-          "last_ms": 1796429438202,
+          "first_ms": 1796459049154,
+          "last_ms": 1796459113178,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 15092.782019999999,
+          "largest_usdt": 22934.1508,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2043,127 +2308,41 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796429362108,
-          "last_ms": 1796429438318,
+          "first_ms": 1796458729478,
+          "last_ms": 1796459113299,
           "threshold_usdt": 100000,
-          "large_count": 1,
+          "large_count": 0,
           "taker_buy_usdt": 0,
-          "taker_sell_usdt": 129823.78317999998,
-          "net_taker_usdt": -129823.78317999998,
-          "largest_usdt": 129823.78317999998,
+          "taker_sell_usdt": 0,
+          "net_taker_usdt": 0,
+          "largest_usdt": 32641.668239999995,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
-        "url": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T22:46:06+00:00",
+        "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+        "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-05T07:46:00+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-        "url": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T21:48:33+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Binance warns Chrome flaw could expose Android users\u2019 saved passwords",
-        "url": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T21:18:52+00:00",
-        "symbols": [
-          "BNBUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "\u2018Memecoins had to walk\u2019 so tokenized RWAs could run: Solana exec",
-        "url": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T20:39:45+00:00",
-        "symbols": [
-          "SOLUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-        "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T20:15:03+00:00",
+        "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+        "published": "2026-12-05T02:11:09+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Token Terminal to acquire Artemis\u2019 crypto data business",
-        "url": "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T19:52:10+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "CFTC sets out public-interest test for prediction markets",
-        "url": "https://cointelegraph.com/news/cftc-public-interest-test-prediction-markets-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T17:48:49+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "US economy loses 6,000 jobs in November ahead of Fed rate decision",
-        "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-04T17:18:57+00:00",
-        "symbols": [],
-        "tags": [
-          "macro"
-        ]
-      },
-      {
-        "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-        "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-        "published": "2026-12-04T23:59:34+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": [
-          "regulatory"
-        ]
-      },
-      {
-        "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-        "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-        "published": "2026-12-04T23:51:40+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-        "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-        "published": "2026-12-04T23:08:22+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
-        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-        "published": "2026-12-04T20:22:40+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": [
-          "liquidity"
-        ]
-      },
-      {
-        "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
-        "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-        "published": "2026-12-04T16:40:07+00:00",
+        "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+        "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+        "published": "2026-12-05T01:33:03+00:00",
         "symbols": [
           "BTCUSDT"
         ],
@@ -2234,8 +2413,11 @@
       "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
       "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
       "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
-      "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+      "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+      "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says"
     ],
-    "observed_at": "2026-12-05T00:10:38.779857+00:00"
+    "observed_at": "2026-12-05T08:25:13.736748+00:00"
   }
 }

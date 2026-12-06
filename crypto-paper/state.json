@@ -6,10 +6,10 @@
   "peak": 100.0,
   "drawdown": 0.0,
   "max_drawdown": 0.0,
-  "day": "2026-12-05",
+  "day": "2026-12-06",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1796508000000,
+  "last_bar": 1796526000000,
   "trades": [],
   "runs": [
     {
@@ -2676,6 +2676,250 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-06T04:17:27.279361+00:00",
+      "local_day": "2026-12-06",
+      "bar_open_ms": 1796526000000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 44214.21,
+          "ema50": 46472.535132126875,
+          "rsi14": 48.19574071321178,
+          "volume_ratio": 0.437292826685717,
+          "breakout": -0.028187799499909794,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1393.89,
+          "ema50": 1423.1623464223571,
+          "rsi14": 53.93320942057965,
+          "volume_ratio": 0.5436839323256197,
+          "breakout": -0.02249842005477143,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 59.06,
+          "ema50": 59.878477070267124,
+          "rsi14": 56.81075306741205,
+          "volume_ratio": 0.9732125583208066,
+          "breakout": -0.009703864815124752,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 440.17,
+          "ema50": 454.9446302498341,
+          "rsi14": 51.56145636450406,
+          "volume_ratio": 0.7250011467993721,
+          "breakout": -0.01965514160636117,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7442,
+          "ema50": 0.7690681064278355,
+          "rsi14": 49.272451029933755,
+          "volume_ratio": 0.5594682418985619,
+          "breakout": -0.02735244078000265,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+                "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
+                "published": "2026-12-05T17:56:00+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-06T04:12:05Z",
+            "market_cap_usd": 887865326696.0,
+            "volume_24h_usd": 54531118158.5371,
+            "circulating_supply": null,
+            "total_supply": 20121781.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.061418231480513986,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-06T04:14:05Z",
+            "market_cap_usd": 170001403768.0,
+            "volume_24h_usd": 22545305884.952667,
+            "circulating_supply": null,
+            "total_supply": 120232214.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.1326183512914995,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-06T04:13:05Z",
+            "market_cap_usd": 34955607046.0,
+            "volume_24h_usd": 4608943381.622129,
+            "circulating_supply": null,
+            "total_supply": 638770968.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.13185133290796433,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-06T04:12:05Z",
+            "market_cap_usd": 57776780299.0,
+            "volume_24h_usd": 1142293582.8714516,
+            "circulating_supply": null,
+            "total_supply": 131509090.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.019770807181708296,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-06T04:12:05Z",
+            "market_cap_usd": 47205524546.0,
+            "volume_24h_usd": 2955886433.2982597,
+            "circulating_supply": null,
+            "total_supply": 99985583260.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.06261738348904185,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796530590344,
+            "last_ms": 1796530646251,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 39314.8693692,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796530576728,
+            "last_ms": 1796530645751,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 22897.399132000002,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796530428535,
+            "last_ms": 1796530646541,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 85837.14759000001,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796530404637,
+            "last_ms": 1796530646553,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 3342.7079999999996,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796530190300,
+            "last_ms": 1796530646282,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 10492.0516,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -2684,24 +2928,7 @@
         "status": "ok",
         "data": {
           "source": "https://cointelegraph.com/rss",
-          "headlines": [
-            {
-              "title": "Here\u2019s what happened in crypto today",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-05T14:31:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Binance announces post-quantum upgrade for blockchain security",
-              "url": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-05T14:23:00+00:00",
-              "symbols": [
-                "BNBUSDT"
-              ],
-              "tags": []
-            }
-          ],
+          "headlines": [],
           "note": "unverified headlines; not sentiment or confirmed events"
         }
       },
@@ -2718,27 +2945,6 @@
                 "BTCUSDT"
               ],
               "tags": []
-            },
-            {
-              "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-              "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-              "published": "2026-12-05T16:10:48+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-              "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-              "published": "2026-12-05T14:28:51+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-              "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-              "published": "2026-12-05T13:00:00+00:00",
-              "symbols": [],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -2750,14 +2956,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-05T23:27:05Z",
-          "market_cap_usd": 859695496011.0,
-          "volume_24h_usd": 64836026757.054436,
+          "asof": "2026-12-06T04:12:05Z",
+          "market_cap_usd": 887865326696.0,
+          "volume_24h_usd": 54531118158.5371,
           "circulating_supply": null,
-          "total_supply": 20121684.0,
+          "total_supply": 20121781.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.07541743216975612,
+          "volume_to_cap": 0.061418231480513986,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -2765,14 +2971,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-05T23:22:06Z",
-          "market_cap_usd": 161452980709.0,
-          "volume_24h_usd": 25988646807.028244,
+          "asof": "2026-12-06T04:14:05Z",
+          "market_cap_usd": 170001403768.0,
+          "volume_24h_usd": 22545305884.952667,
           "circulating_supply": null,
           "total_supply": 120232214.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.16096727785948853,
+          "volume_to_cap": 0.1326183512914995,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -2780,14 +2986,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-05T23:26:05Z",
-          "market_cap_usd": 33217166861.0,
-          "volume_24h_usd": 5328219117.879302,
+          "asof": "2026-12-06T04:13:05Z",
+          "market_cap_usd": 34955607046.0,
+          "volume_24h_usd": 4608943381.622129,
           "circulating_supply": null,
-          "total_supply": 638771059.0,
+          "total_supply": 638770968.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.16040558606866379,
+          "volume_to_cap": 0.13185133290796433,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -2795,14 +3001,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-05T23:24:05Z",
-          "market_cap_usd": 55343285156.0,
-          "volume_24h_usd": 1274132722.7887669,
+          "asof": "2026-12-06T04:12:05Z",
+          "market_cap_usd": 57776780299.0,
+          "volume_24h_usd": 1142293582.8714516,
           "circulating_supply": null,
-          "total_supply": 131509101.0,
+          "total_supply": 131509090.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.02302235436868772,
+          "volume_to_cap": 0.019770807181708296,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -2810,14 +3016,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-05T23:24:05Z",
-          "market_cap_usd": 46268595964.0,
-          "volume_24h_usd": 3549927309.972128,
+          "asof": "2026-12-06T04:12:05Z",
+          "market_cap_usd": 47205524546.0,
+          "volume_24h_usd": 2955886433.2982597,
           "circulating_supply": null,
           "total_supply": 99985583260.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.07672433615090037,
+          "volume_to_cap": 0.06261738348904185,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -2828,14 +3034,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796513225670,
-          "last_ms": 1796513250818,
+          "first_ms": 1796530590344,
+          "last_ms": 1796530646251,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 78265.71506940002,
+          "largest_usdt": 39314.8693692,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2844,14 +3050,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796513198808,
-          "last_ms": 1796513250749,
+          "first_ms": 1796530576728,
+          "last_ms": 1796530645751,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 55917.323082,
+          "largest_usdt": 22897.399132000002,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2860,14 +3066,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796512875451,
-          "last_ms": 1796513249574,
+          "first_ms": 1796530428535,
+          "last_ms": 1796530646541,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 92478.91674,
+          "largest_usdt": 85837.14759000001,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2876,14 +3082,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796512950567,
-          "last_ms": 1796513250746,
+          "first_ms": 1796530404637,
+          "last_ms": 1796530646553,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 4643.67937,
+          "largest_usdt": 3342.7079999999996,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -2892,29 +3098,19 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796512725734,
-          "last_ms": 1796513250763,
+          "first_ms": 1796530190300,
+          "last_ms": 1796530646282,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 39714.66009,
+          "largest_usdt": 10492.0516,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
-    "fresh_news": [
-      {
-        "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
-        "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-        "published": "2026-12-05T17:56:00+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      }
-    ],
+    "fresh_news": [],
     "seen_news": [
       "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -2991,6 +3187,6 @@
       "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
       "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat"
     ],
-    "observed_at": "2026-12-05T23:27:31.317393+00:00"
+    "observed_at": "2026-12-06T04:17:27.279299+00:00"
   }
 }

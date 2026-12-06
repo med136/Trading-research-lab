@@ -9,7 +9,7 @@
   "day": "2026-12-06",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1796558400000,
+  "last_bar": 1796587200000,
   "trades": [],
   "runs": [
     {
@@ -3184,6 +3184,317 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-06T21:48:17.928801+00:00",
+      "local_day": "2026-12-06",
+      "bar_open_ms": 1796587200000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 46580.01,
+          "ema50": 46043.79241282129,
+          "rsi14": 63.18580080179856,
+          "volume_ratio": 1.0242964884370465,
+          "breakout": -0.011161739439928486,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1442.9,
+          "ema50": 1423.9964417186038,
+          "rsi14": 63.063238197206495,
+          "volume_ratio": 1.0975178427711727,
+          "breakout": -0.00861586356623023,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 61.82,
+          "ema50": 60.31463281811986,
+          "rsi14": 65.13198282125097,
+          "volume_ratio": 0.4954435429682477,
+          "breakout": -0.011746031746031727,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 461.54,
+          "ema50": 453.15384873527364,
+          "rsi14": 65.7887728780986,
+          "volume_ratio": 0.5914601035843857,
+          "breakout": -0.0003669724770642979,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7747,
+          "ema50": 0.7661420873779103,
+          "rsi14": 62.15952421877235,
+          "volume_ratio": 0.7120445464744983,
+          "breakout": -0.008396946564885543,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-06T14:20:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Payward wins conditional OCC approval for US national trust bank",
+                "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-06T14:08:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+                "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-06T14:00:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+                "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-06T10:40:00+00:00",
+                "symbols": [],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+                "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+                "published": "2026-12-06T19:30:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+                "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+                "published": "2026-12-06T16:31:23+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-06T21:44:05Z",
+            "market_cap_usd": 937516283346.0,
+            "volume_24h_usd": 34229519324.3056,
+            "circulating_supply": null,
+            "total_supply": 20122084.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.03651085312581482,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-06T21:47:05Z",
+            "market_cap_usd": 176478744595.0,
+            "volume_24h_usd": 11875821101.141962,
+            "circulating_supply": null,
+            "total_supply": 120232214.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.06729320932328543,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-06T21:46:05Z",
+            "market_cap_usd": 36707204105.0,
+            "volume_24h_usd": 2944105617.8904076,
+            "circulating_supply": null,
+            "total_supply": 638831587.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.08020511748780622,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-06T21:43:05Z",
+            "market_cap_usd": 60738445534.0,
+            "volume_24h_usd": 597652201.395017,
+            "circulating_supply": null,
+            "total_supply": 131509047.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.009839767813294875,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-06T21:46:05Z",
+            "market_cap_usd": 49283563752.0,
+            "volume_24h_usd": 2024755989.5413423,
+            "circulating_supply": null,
+            "total_supply": 99985583260.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.041083798236063535,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796593527992,
+            "last_ms": 1796593697053,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 50638.5335358,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796593465692,
+            "last_ms": 1796593697196,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 27214.105151999996,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796592844691,
+            "last_ms": 1796593697012,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 50016.141899999995,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796593184523,
+            "last_ms": 1796593697067,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 11218.148759999998,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1796592818025,
+            "last_ms": 1796593696463,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 37694.33835,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Payward wins conditional OCC approval for US national trust bank",
+          "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-06T14:08:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+          "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-06T14:00:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+          "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+          "published": "2026-12-06T19:30:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+          "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+          "published": "2026-12-06T16:31:23+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -3194,16 +3505,30 @@
           "source": "https://cointelegraph.com/rss",
           "headlines": [
             {
-              "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-              "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-06T10:40:00+00:00",
+              "title": "Here\u2019s what happened in crypto today",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-06T14:20:00+00:00",
               "symbols": [],
               "tags": []
             },
             {
-              "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-              "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-06T07:40:00+00:00",
+              "title": "Payward wins conditional OCC approval for US national trust bank",
+              "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-06T14:08:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+              "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-06T14:00:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
+              "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-06T10:40:00+00:00",
               "symbols": [],
               "tags": []
             }
@@ -3215,7 +3540,24 @@
         "status": "ok",
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-          "headlines": [],
+          "headlines": [
+            {
+              "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+              "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+              "published": "2026-12-06T19:30:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+              "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+              "published": "2026-12-06T16:31:23+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            }
+          ],
           "note": "unverified headlines; not sentiment or confirmed events"
         }
       }
@@ -3225,14 +3567,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-06T13:53:05Z",
-          "market_cap_usd": 924450514527.0,
-          "volume_24h_usd": 41657036866.45551,
+          "asof": "2026-12-06T21:44:05Z",
+          "market_cap_usd": 937516283346.0,
+          "volume_24h_usd": 34229519324.3056,
           "circulating_supply": null,
-          "total_supply": 20121925.0,
+          "total_supply": 20122084.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.0450614026514654,
+          "volume_to_cap": 0.03651085312581482,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -3240,14 +3582,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-06T13:55:05Z",
-          "market_cap_usd": 173503887423.0,
-          "volume_24h_usd": 15694010256.852121,
+          "asof": "2026-12-06T21:47:05Z",
+          "market_cap_usd": 176478744595.0,
+          "volume_24h_usd": 11875821101.141962,
           "circulating_supply": null,
           "total_supply": 120232214.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.09045336384072103,
+          "volume_to_cap": 0.06729320932328543,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -3255,14 +3597,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-06T13:52:05Z",
-          "market_cap_usd": 35896463686.0,
-          "volume_24h_usd": 3603259746.6285586,
+          "asof": "2026-12-06T21:46:05Z",
+          "market_cap_usd": 36707204105.0,
+          "volume_24h_usd": 2944105617.8904076,
           "circulating_supply": null,
-          "total_supply": 638770848.0,
+          "total_supply": 638831587.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.1003792400874816,
+          "volume_to_cap": 0.08020511748780622,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -3270,14 +3612,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-06T13:52:05Z",
-          "market_cap_usd": 59064553449.0,
-          "volume_24h_usd": 781215239.5363818,
+          "asof": "2026-12-06T21:43:05Z",
+          "market_cap_usd": 60738445534.0,
+          "volume_24h_usd": 597652201.395017,
           "circulating_supply": null,
-          "total_supply": 131509073.0,
+          "total_supply": 131509047.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.013226464840895336,
+          "volume_to_cap": 0.009839767813294875,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -3285,14 +3627,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-06T13:52:05Z",
-          "market_cap_usd": 48800973002.0,
-          "volume_24h_usd": 2428771511.3954864,
+          "asof": "2026-12-06T21:46:05Z",
+          "market_cap_usd": 49283563752.0,
+          "volume_24h_usd": 2024755989.5413423,
           "circulating_supply": null,
           "total_supply": 99985583260.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.049768915699610096,
+          "volume_to_cap": 0.041083798236063535,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -3303,14 +3645,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796565325752,
-          "last_ms": 1796565351253,
+          "first_ms": 1796593527992,
+          "last_ms": 1796593697053,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 42193.713043799995,
+          "largest_usdt": 50638.5335358,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -3319,14 +3661,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796565286625,
-          "last_ms": 1796565350372,
+          "first_ms": 1796593465692,
+          "last_ms": 1796593697196,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 39662.45403,
+          "largest_usdt": 27214.105151999996,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -3335,14 +3677,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796565147573,
-          "last_ms": 1796565351272,
+          "first_ms": 1796592844691,
+          "last_ms": 1796593697012,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 37237.766,
+          "largest_usdt": 50016.141899999995,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -3351,14 +3693,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796565259987,
-          "last_ms": 1796565351255,
+          "first_ms": 1796593184523,
+          "last_ms": 1796593697067,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 3617.8305,
+          "largest_usdt": 11218.148759999998,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -3367,31 +3709,47 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1796565043209,
-          "last_ms": 1796565350644,
+          "first_ms": 1796592818025,
+          "last_ms": 1796593696463,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 17382.54588,
+          "largest_usdt": 37694.33835,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-        "url": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-06T10:40:00+00:00",
+        "title": "Payward wins conditional OCC approval for US national trust bank",
+        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-06T14:08:00+00:00",
         "symbols": [],
         "tags": []
       },
       {
-        "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-        "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-06T07:40:00+00:00",
+        "title": "France\u2019s DeFi liability proposal could leave platforms paying",
+        "url": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-06T14:00:00+00:00",
         "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+        "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+        "published": "2026-12-06T19:30:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+        "published": "2026-12-06T16:31:23+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
         "tags": []
       }
     ],
@@ -3471,8 +3829,12 @@
       "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
       "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week"
     ],
-    "observed_at": "2026-12-06T13:55:51.869481+00:00"
+    "observed_at": "2026-12-06T21:48:17.928736+00:00"
   }
 }

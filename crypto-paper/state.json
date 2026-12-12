@@ -9,7 +9,7 @@
   "day": "2026-12-12",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1797040800000,
+  "last_bar": 1797098400000,
   "trades": [],
   "runs": [
     {
@@ -9023,6 +9023,386 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-12T19:32:09.828016+00:00",
+      "local_day": "2026-12-12",
+      "bar_open_ms": 1797098400000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 47787.81,
+          "ema50": 47494.14490632643,
+          "rsi14": 53.602465646254466,
+          "volume_ratio": 0.7436204929434321,
+          "breakout": -0.012729045048261445,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1464.28,
+          "ema50": 1458.55065909276,
+          "rsi14": 48.60476750282083,
+          "volume_ratio": 0.8573008713949863,
+          "breakout": -0.014066133131455105,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 57.57,
+          "ema50": 58.01559480608535,
+          "rsi14": 42.607931985054165,
+          "volume_ratio": 1.6850864754348414,
+          "breakout": -0.016278272789581938,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 450.3,
+          "ema50": 447.31932600262684,
+          "rsi14": 52.00356170954124,
+          "volume_ratio": 1.0112042781898503,
+          "breakout": -0.01053745425686703,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7804,
+          "ema50": 0.7824305889854712,
+          "rsi14": 46.43434433967739,
+          "volume_ratio": 1.5242773617926242,
+          "breakout": -0.01154822335025385,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-12T13:19:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+                "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-12T12:02:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+                "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-12T09:13:00+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+                "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+                "published": "2026-12-12T18:55:27+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+                "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+                "published": "2026-12-12T17:43:48+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+                "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+                "published": "2026-12-12T17:16:39+00:00",
+                "symbols": [],
+                "tags": [
+                  "security"
+                ]
+              },
+              {
+                "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+                "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+                "published": "2026-12-12T16:55:48+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "A 'Darwinian market' is coming, and Fed is the reason",
+                "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+                "published": "2026-12-12T15:00:00+00:00",
+                "symbols": [],
+                "tags": [
+                  "macro"
+                ]
+              },
+              {
+                "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+                "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+                "published": "2026-12-12T13:38:00+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-12T19:31:05Z",
+            "market_cap_usd": 960616593936.0,
+            "volume_24h_usd": 11136992296.732216,
+            "circulating_supply": null,
+            "total_supply": 20124344.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.01159358725118401,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-12T19:29:05Z",
+            "market_cap_usd": 178845690204.0,
+            "volume_24h_usd": 3455270047.9426556,
+            "circulating_supply": null,
+            "total_supply": 122296604.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.019319839600280043,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-12T19:28:05Z",
+            "market_cap_usd": 34172541756.0,
+            "volume_24h_usd": 1369780763.9422662,
+            "circulating_supply": null,
+            "total_supply": 639134018.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.040084251669741854,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-12T19:31:05Z",
+            "market_cap_usd": 59169270596.0,
+            "volume_24h_usd": 219201599.921913,
+            "circulating_supply": null,
+            "total_supply": 131508670.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.0037046527312900764,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-12T19:31:05Z",
+            "market_cap_usd": 49736786825.0,
+            "volume_24h_usd": 705022063.9524698,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.01417506254340687,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797103834531,
+            "last_ms": 1797103927009,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 73384.79616,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797103586522,
+            "last_ms": 1797103926590,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 38439.159903,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797102186395,
+            "last_ms": 1797103926233,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 52702.88782,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797103054105,
+            "last_ms": 1797103924840,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 9771.3,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797101800836,
+            "last_ms": 1797103926970,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 20675.87322,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+          "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-12T12:02:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+          "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-12T09:13:00+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+          "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+          "published": "2026-12-12T18:55:27+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+          "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+          "published": "2026-12-12T17:43:48+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+          "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+          "published": "2026-12-12T17:16:39+00:00",
+          "symbols": [],
+          "tags": [
+            "security"
+          ]
+        },
+        {
+          "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+          "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+          "published": "2026-12-12T16:55:48+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "A 'Darwinian market' is coming, and Fed is the reason",
+          "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+          "published": "2026-12-12T15:00:00+00:00",
+          "symbols": [],
+          "tags": [
+            "macro"
+          ]
+        },
+        {
+          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+          "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+          "published": "2026-12-12T13:38:00+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -9035,44 +9415,21 @@
             {
               "title": "Here\u2019s what happened in crypto today",
               "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T21:57:21+00:00",
+              "published": "2026-12-12T13:19:00+00:00",
               "symbols": [],
               "tags": []
             },
             {
-              "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-              "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T21:52:25+00:00",
+              "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+              "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-12T12:02:00+00:00",
               "symbols": [],
               "tags": []
             },
             {
-              "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-              "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T21:32:38+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Ledger finds 7 more apps affected by private key vulnerability",
-              "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T19:59:39+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-              "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T17:43:44+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-              "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-11T17:05:44+00:00",
+              "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+              "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-12T09:13:00+00:00",
               "symbols": [
                 "BTCUSDT"
               ],
@@ -9088,30 +9445,52 @@
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
           "headlines": [
             {
-              "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-              "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-              "published": "2026-12-11T23:38:01+00:00",
+              "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+              "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+              "published": "2026-12-12T18:55:27+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+              "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+              "published": "2026-12-12T17:43:48+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+              "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+              "published": "2026-12-12T17:16:39+00:00",
+              "symbols": [],
+              "tags": [
+                "security"
+              ]
+            },
+            {
+              "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+              "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+              "published": "2026-12-12T16:55:48+00:00",
               "symbols": [],
               "tags": []
             },
             {
-              "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-              "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-              "published": "2026-12-11T19:29:53+00:00",
+              "title": "A 'Darwinian market' is coming, and Fed is the reason",
+              "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+              "published": "2026-12-12T15:00:00+00:00",
               "symbols": [],
-              "tags": []
+              "tags": [
+                "macro"
+              ]
             },
             {
-              "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-              "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-              "published": "2026-12-11T16:03:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-              "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-              "published": "2026-12-11T15:54:34+00:00",
+              "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+              "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+              "published": "2026-12-12T13:38:00+00:00",
               "symbols": [
                 "BTCUSDT"
               ],
@@ -9127,14 +9506,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-12T03:39:05Z",
-          "market_cap_usd": 955218594309.0,
-          "volume_24h_usd": 15867997468.860231,
+          "asof": "2026-12-12T19:31:05Z",
+          "market_cap_usd": 960616593936.0,
+          "volume_24h_usd": 11136992296.732216,
           "circulating_supply": null,
-          "total_supply": 20124209.0,
+          "total_supply": 20124344.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01661190178185241,
+          "volume_to_cap": 0.01159358725118401,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9142,14 +9521,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-12T03:43:05Z",
-          "market_cap_usd": 178232002410.0,
-          "volume_24h_usd": 5139576087.730562,
+          "asof": "2026-12-12T19:29:05Z",
+          "market_cap_usd": 178845690204.0,
+          "volume_24h_usd": 3455270047.9426556,
           "circulating_supply": null,
           "total_supply": 122296604.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.02883643800347158,
+          "volume_to_cap": 0.019319839600280043,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9157,14 +9536,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-12T03:41:05Z",
-          "market_cap_usd": 34266134162.0,
-          "volume_24h_usd": 1909324661.3156354,
+          "asof": "2026-12-12T19:28:05Z",
+          "market_cap_usd": 34172541756.0,
+          "volume_24h_usd": 1369780763.9422662,
           "circulating_supply": null,
-          "total_supply": 639134229.0,
+          "total_supply": 639134018.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.05572045718051886,
+          "volume_to_cap": 0.040084251669741854,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9172,14 +9551,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-12T03:39:05Z",
-          "market_cap_usd": 58897963007.0,
-          "volume_24h_usd": 338628269.22539246,
+          "asof": "2026-12-12T19:31:05Z",
+          "market_cap_usd": 59169270596.0,
+          "volume_24h_usd": 219201599.921913,
           "circulating_supply": null,
-          "total_supply": 131508709.0,
+          "total_supply": 131508670.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.005749405445229856,
+          "volume_to_cap": 0.0037046527312900764,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9187,14 +9566,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-12T03:44:05Z",
-          "market_cap_usd": 49655598310.0,
-          "volume_24h_usd": 936997329.6098882,
+          "asof": "2026-12-12T19:31:05Z",
+          "market_cap_usd": 49736786825.0,
+          "volume_24h_usd": 705022063.9524698,
           "circulating_supply": null,
           "total_supply": 99985531706.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01886992326142587,
+          "volume_to_cap": 0.01417506254340687,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -9205,14 +9584,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797046907607,
-          "last_ms": 1797047109668,
+          "first_ms": 1797103834531,
+          "last_ms": 1797103927009,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 79994.0179521,
+          "largest_usdt": 73384.79616,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9221,14 +9600,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797046556348,
-          "last_ms": 1797047108162,
+          "first_ms": 1797103586522,
+          "last_ms": 1797103926590,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 99506.86788,
+          "largest_usdt": 38439.159903,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9237,14 +9616,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797045947063,
-          "last_ms": 1797047099025,
+          "first_ms": 1797102186395,
+          "last_ms": 1797103926233,
           "threshold_usdt": 100000,
-          "large_count": 1,
-          "taker_buy_usdt": 134880.78863999998,
+          "large_count": 0,
+          "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 134880.78863999998,
-          "largest_usdt": 134880.78863999998,
+          "net_taker_usdt": 0,
+          "largest_usdt": 52702.88782,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9253,14 +9632,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797045918344,
-          "last_ms": 1797047106859,
+          "first_ms": 1797103054105,
+          "last_ms": 1797103924840,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 13260.936,
+          "largest_usdt": 9771.3,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9269,83 +9648,82 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797044990550,
-          "last_ms": 1797047110230,
+          "first_ms": 1797101800836,
+          "last_ms": 1797103926970,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 70132.585,
+          "largest_usdt": 20675.87322,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "US lawmaker moves to block CFTC\u2019s prediction market framework",
-        "url": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-11T21:52:25+00:00",
+        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-12T12:02:00+00:00",
         "symbols": [],
         "tags": []
       },
       {
-        "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-        "url": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-11T21:32:38+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Ledger finds 7 more apps affected by private key vulnerability",
-        "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-11T19:59:39+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-        "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-11T17:43:44+00:00",
+        "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
+        "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-12T09:13:00+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-11T17:05:44+00:00",
+        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+        "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+        "published": "2026-12-12T18:55:27+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
-        "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
-        "published": "2026-12-11T23:38:01+00:00",
+        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
+        "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+        "published": "2026-12-12T17:43:48+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+        "published": "2026-12-12T17:16:39+00:00",
+        "symbols": [],
+        "tags": [
+          "security"
+        ]
+      },
+      {
+        "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
+        "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+        "published": "2026-12-12T16:55:48+00:00",
         "symbols": [],
         "tags": []
       },
       {
-        "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-        "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-        "published": "2026-12-11T19:29:53+00:00",
+        "title": "A 'Darwinian market' is coming, and Fed is the reason",
+        "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+        "published": "2026-12-12T15:00:00+00:00",
         "symbols": [],
-        "tags": []
+        "tags": [
+          "macro"
+        ]
       },
       {
-        "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-        "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-        "published": "2026-12-11T16:03:00+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
-        "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
-        "published": "2026-12-11T15:54:34+00:00",
+        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+        "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+        "published": "2026-12-12T13:38:00+00:00",
         "symbols": [
           "BTCUSDT"
         ],
@@ -9619,8 +9997,16 @@
       "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
       "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
       "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-      "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027"
+      "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+      "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
+      "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+      "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
+      "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
+      "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
     ],
-    "observed_at": "2026-12-12T03:45:11.177106+00:00"
+    "observed_at": "2026-12-12T19:32:09.827958+00:00"
   }
 }

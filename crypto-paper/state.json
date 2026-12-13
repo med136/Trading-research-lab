@@ -6,10 +6,10 @@
   "peak": 100.0,
   "drawdown": 0.0,
   "max_drawdown": 0.0,
-  "day": "2026-12-12",
+  "day": "2026-12-13",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1797098400000,
+  "last_bar": 1797145200000,
   "trades": [],
   "runs": [
     {
@@ -9403,6 +9403,264 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-13T08:11:01.477065+00:00",
+      "local_day": "2026-12-13",
+      "bar_open_ms": 1797145200000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 48538.18,
+          "ema50": 47724.97323577675,
+          "rsi14": 69.38571636273068,
+          "volume_ratio": 1.0859196600644947,
+          "breakout": -0.0018106427884473364,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1491.18,
+          "ema50": 1464.5952273616304,
+          "rsi14": 70.94448800664753,
+          "volume_ratio": 1.4754477393675596,
+          "breakout": -0.0031579650153558125,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 58.2,
+          "ema50": 57.88530894869614,
+          "rsi14": 60.56091320052104,
+          "volume_ratio": 0.8526831617868288,
+          "breakout": -0.008516436722875165,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 456.34,
+          "ema50": 449.73522818736035,
+          "rsi14": 69.55448083972499,
+          "volume_ratio": 1.1157100471149477,
+          "breakout": -0.007239130434782526,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7929,
+          "ema50": 0.7832695085476972,
+          "rsi14": 68.29488200031338,
+          "volume_ratio": 1.008682051604601,
+          "breakout": -0.002138633790413902,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+                "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-13T07:07:00+00:00",
+                "symbols": [
+                  "SOLUSDT"
+                ],
+                "tags": [
+                  "security"
+                ]
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-13T08:07:05Z",
+            "market_cap_usd": 977425356416.0,
+            "volume_24h_usd": 9296058312.865328,
+            "circulating_supply": null,
+            "total_supply": 20124391.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.009510760337701788,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-13T08:10:05Z",
+            "market_cap_usd": 182545961464.0,
+            "volume_24h_usd": 3582855607.458971,
+            "circulating_supply": null,
+            "total_supply": 122299600.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.019627142549332968,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-13T08:09:05Z",
+            "market_cap_usd": 34605104664.0,
+            "volume_24h_usd": 1016302132.8460222,
+            "circulating_supply": null,
+            "total_supply": 639194736.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.029368561162113473,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-13T08:06:05Z",
+            "market_cap_usd": 60036120031.0,
+            "volume_24h_usd": 190611884.11261725,
+            "circulating_supply": null,
+            "total_supply": 131508646.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.003174953411616102,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-13T08:09:05Z",
+            "market_cap_usd": 50569671066.0,
+            "volume_24h_usd": 552199712.4886439,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.01091958284181741,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797149294906,
+            "last_ms": 1797149460857,
+            "threshold_usdt": 100000,
+            "large_count": 4,
+            "taker_buy_usdt": 607496.5302939999,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 607496.5302939999,
+            "largest_usdt": 222795.2334705,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797149161403,
+            "last_ms": 1797149460720,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 88072.510599,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797148754289,
+            "last_ms": 1797149460221,
+            "threshold_usdt": 100000,
+            "large_count": 5,
+            "taker_buy_usdt": 115937.53709999999,
+            "taker_sell_usdt": 579916.3602499999,
+            "net_taker_usdt": -463978.82314999995,
+            "largest_usdt": 197790.48612,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797148697572,
+            "last_ms": 1797149459021,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 9714.35088,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797147718077,
+            "last_ms": 1797149457027,
+            "threshold_usdt": 100000,
+            "large_count": 1,
+            "taker_buy_usdt": 143408.2611,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 143408.2611,
+            "largest_usdt": 143408.2611,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-13T07:07:00+00:00",
+          "symbols": [
+            "SOLUSDT"
+          ],
+          "tags": [
+            "security"
+          ]
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -9413,27 +9671,15 @@
           "source": "https://cointelegraph.com/rss",
           "headlines": [
             {
-              "title": "Here\u2019s what happened in crypto today",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-12T13:19:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-              "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-12T12:02:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
-              "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-12T09:13:00+00:00",
+              "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+              "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-13T07:07:00+00:00",
               "symbols": [
-                "BTCUSDT"
+                "SOLUSDT"
               ],
-              "tags": []
+              "tags": [
+                "security"
+              ]
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -9443,60 +9689,7 @@
         "status": "ok",
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-          "headlines": [
-            {
-              "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-              "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-              "published": "2026-12-12T18:55:27+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-              "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-              "published": "2026-12-12T17:43:48+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-              "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-              "published": "2026-12-12T17:16:39+00:00",
-              "symbols": [],
-              "tags": [
-                "security"
-              ]
-            },
-            {
-              "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-              "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-              "published": "2026-12-12T16:55:48+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "A 'Darwinian market' is coming, and Fed is the reason",
-              "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-              "published": "2026-12-12T15:00:00+00:00",
-              "symbols": [],
-              "tags": [
-                "macro"
-              ]
-            },
-            {
-              "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-              "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-              "published": "2026-12-12T13:38:00+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
-            }
-          ],
+          "headlines": [],
           "note": "unverified headlines; not sentiment or confirmed events"
         }
       }
@@ -9506,14 +9699,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-12T19:31:05Z",
-          "market_cap_usd": 960616593936.0,
-          "volume_24h_usd": 11136992296.732216,
+          "asof": "2026-12-13T08:07:05Z",
+          "market_cap_usd": 977425356416.0,
+          "volume_24h_usd": 9296058312.865328,
           "circulating_supply": null,
-          "total_supply": 20124344.0,
+          "total_supply": 20124391.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01159358725118401,
+          "volume_to_cap": 0.009510760337701788,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9521,14 +9714,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-12T19:29:05Z",
-          "market_cap_usd": 178845690204.0,
-          "volume_24h_usd": 3455270047.9426556,
+          "asof": "2026-12-13T08:10:05Z",
+          "market_cap_usd": 182545961464.0,
+          "volume_24h_usd": 3582855607.458971,
           "circulating_supply": null,
-          "total_supply": 122296604.0,
+          "total_supply": 122299600.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.019319839600280043,
+          "volume_to_cap": 0.019627142549332968,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9536,14 +9729,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-12T19:28:05Z",
-          "market_cap_usd": 34172541756.0,
-          "volume_24h_usd": 1369780763.9422662,
+          "asof": "2026-12-13T08:09:05Z",
+          "market_cap_usd": 34605104664.0,
+          "volume_24h_usd": 1016302132.8460222,
           "circulating_supply": null,
-          "total_supply": 639134018.0,
+          "total_supply": 639194736.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.040084251669741854,
+          "volume_to_cap": 0.029368561162113473,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9551,14 +9744,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-12T19:31:05Z",
-          "market_cap_usd": 59169270596.0,
-          "volume_24h_usd": 219201599.921913,
+          "asof": "2026-12-13T08:06:05Z",
+          "market_cap_usd": 60036120031.0,
+          "volume_24h_usd": 190611884.11261725,
           "circulating_supply": null,
-          "total_supply": 131508670.0,
+          "total_supply": 131508646.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.0037046527312900764,
+          "volume_to_cap": 0.003174953411616102,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9566,14 +9759,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-12T19:31:05Z",
-          "market_cap_usd": 49736786825.0,
-          "volume_24h_usd": 705022063.9524698,
+          "asof": "2026-12-13T08:09:05Z",
+          "market_cap_usd": 50569671066.0,
+          "volume_24h_usd": 552199712.4886439,
           "circulating_supply": null,
           "total_supply": 99985531706.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01417506254340687,
+          "volume_to_cap": 0.01091958284181741,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -9584,14 +9777,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797103834531,
-          "last_ms": 1797103927009,
+          "first_ms": 1797149294906,
+          "last_ms": 1797149460857,
           "threshold_usdt": 100000,
-          "large_count": 0,
-          "taker_buy_usdt": 0,
+          "large_count": 4,
+          "taker_buy_usdt": 607496.5302939999,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 0,
-          "largest_usdt": 73384.79616,
+          "net_taker_usdt": 607496.5302939999,
+          "largest_usdt": 222795.2334705,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9600,14 +9793,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797103586522,
-          "last_ms": 1797103926590,
+          "first_ms": 1797149161403,
+          "last_ms": 1797149460720,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 38439.159903,
+          "largest_usdt": 88072.510599,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9616,14 +9809,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797102186395,
-          "last_ms": 1797103926233,
+          "first_ms": 1797148754289,
+          "last_ms": 1797149460221,
           "threshold_usdt": 100000,
-          "large_count": 0,
-          "taker_buy_usdt": 0,
-          "taker_sell_usdt": 0,
-          "net_taker_usdt": 0,
-          "largest_usdt": 52702.88782,
+          "large_count": 5,
+          "taker_buy_usdt": 115937.53709999999,
+          "taker_sell_usdt": 579916.3602499999,
+          "net_taker_usdt": -463978.82314999995,
+          "largest_usdt": 197790.48612,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9632,14 +9825,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797103054105,
-          "last_ms": 1797103924840,
+          "first_ms": 1797148697572,
+          "last_ms": 1797149459021,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 9771.3,
+          "largest_usdt": 9714.35088,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9648,86 +9841,29 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797101800836,
-          "last_ms": 1797103926970,
+          "first_ms": 1797147718077,
+          "last_ms": 1797149457027,
           "threshold_usdt": 100000,
-          "large_count": 0,
-          "taker_buy_usdt": 0,
+          "large_count": 1,
+          "taker_buy_usdt": 143408.2611,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 0,
-          "largest_usdt": 20675.87322,
+          "net_taker_usdt": 143408.2611,
+          "largest_usdt": 143408.2611,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
-        "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-12T12:02:00+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Scaramucci says Bitcoin\u2019s price may drop into the low-$30,000 range: Report",
-        "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-12T09:13:00+00:00",
+        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+        "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-13T07:07:00+00:00",
         "symbols": [
-          "BTCUSDT"
+          "SOLUSDT"
         ],
-        "tags": []
-      },
-      {
-        "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-        "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-        "published": "2026-12-12T18:55:27+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-        "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-        "published": "2026-12-12T17:43:48+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-        "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-        "published": "2026-12-12T17:16:39+00:00",
-        "symbols": [],
         "tags": [
           "security"
         ]
-      },
-      {
-        "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-        "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-        "published": "2026-12-12T16:55:48+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "A 'Darwinian market' is coming, and Fed is the reason",
-        "url": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-        "published": "2026-12-12T15:00:00+00:00",
-        "symbols": [],
-        "tags": [
-          "macro"
-        ]
-      },
-      {
-        "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-        "url": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-        "published": "2026-12-12T13:38:00+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
       }
     ],
     "seen_news": [
@@ -10005,8 +10141,9 @@
       "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
       "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
       "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide"
+      "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
+      "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ],
-    "observed_at": "2026-12-12T19:32:09.827958+00:00"
+    "observed_at": "2026-12-13T08:11:01.476990+00:00"
   }
 }

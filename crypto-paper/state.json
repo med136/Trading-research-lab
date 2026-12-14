@@ -6,10 +6,10 @@
   "peak": 100.0,
   "drawdown": 0.0,
   "max_drawdown": 0.0,
-  "day": "2026-12-13",
+  "day": "2026-12-14",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1797145200000,
+  "last_bar": 1797202800000,
   "trades": [],
   "runs": [
     {
@@ -9661,6 +9661,368 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-14T00:07:26.353897+00:00",
+      "local_day": "2026-12-14",
+      "bar_open_ms": 1797202800000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 47671.35,
+          "ema50": 47798.54070326681,
+          "rsi14": 42.3291738734715,
+          "volume_ratio": 0.474465707584722,
+          "breakout": -0.02346716963667339,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1472.0,
+          "ema50": 1470.4538915089183,
+          "rsi14": 45.7647220261217,
+          "volume_ratio": 1.3777444485433201,
+          "breakout": -0.018654025904660254,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 57.51,
+          "ema50": 57.794349815329895,
+          "rsi14": 44.82921567991836,
+          "volume_ratio": 0.7706825058773187,
+          "breakout": -0.021120763072730364,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 449.52,
+          "ema50": 450.21268559028044,
+          "rsi14": 42.562344521006096,
+          "volume_ratio": 0.7894496196437337,
+          "breakout": -0.023499999999999965,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7868,
+          "ema50": 0.7847339496379585,
+          "rsi14": 50.41358393553529,
+          "volume_ratio": 0.6395398133926284,
+          "breakout": -0.011447980878097841,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+                "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-13T23:16:27+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-13T14:25:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+                "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-13T12:15:00+00:00",
+                "symbols": [],
+                "tags": [
+                  "liquidity"
+                ]
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+                "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+                "published": "2026-12-13T19:30:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+                "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+                "published": "2026-12-13T17:56:09+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+                "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+                "published": "2026-12-13T17:32:11+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+                "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+                "published": "2026-12-13T15:31:17+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+                "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+                "published": "2026-12-13T15:29:42+00:00",
+                "symbols": [
+                  "ETHUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-14T00:04:05Z",
+            "market_cap_usd": 957605127806.0,
+            "volume_24h_usd": 9170903118.97724,
+            "circulating_supply": null,
+            "total_supply": 20124391.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.0095769152155534,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-14T00:02:06Z",
+            "market_cap_usd": 179613975520.0,
+            "volume_24h_usd": 4673796402.142867,
+            "circulating_supply": null,
+            "total_supply": 122299600.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.02602134042527465,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-14T00:06:05Z",
+            "market_cap_usd": 34184558482.0,
+            "volume_24h_usd": 983890145.1581362,
+            "circulating_supply": null,
+            "total_supply": 639194502.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.028781712821483625,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-14T00:07:05Z",
+            "market_cap_usd": 59068984557.0,
+            "volume_24h_usd": 196242740.11165348,
+            "circulating_supply": null,
+            "total_supply": 131508607.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.0033222636478926508,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-14T00:03:05Z",
+            "market_cap_usd": 50095739778.0,
+            "volume_24h_usd": 547192400.2783382,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.010922932822296453,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797206781314,
+            "last_ms": 1797206845324,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 53649.6573888,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797206683768,
+            "last_ms": 1797206845111,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 40435.470661,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797205566556,
+            "last_ms": 1797206844864,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 47471.35338,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797206038228,
+            "last_ms": 1797206845400,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 6580.01828,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797205179112,
+            "last_ms": 1797206844730,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 32435.900980000002,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+          "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-13T23:16:27+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+          "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-13T12:15:00+00:00",
+          "symbols": [],
+          "tags": [
+            "liquidity"
+          ]
+        },
+        {
+          "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+          "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+          "published": "2026-12-13T19:30:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+          "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+          "published": "2026-12-13T17:56:09+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+          "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+          "published": "2026-12-13T17:32:11+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+          "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+          "published": "2026-12-13T15:31:17+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+          "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+          "published": "2026-12-13T15:29:42+00:00",
+          "symbols": [
+            "ETHUSDT"
+          ],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -9671,14 +10033,28 @@
           "source": "https://cointelegraph.com/rss",
           "headlines": [
             {
-              "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-              "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-13T07:07:00+00:00",
+              "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+              "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-13T23:16:27+00:00",
               "symbols": [
-                "SOLUSDT"
+                "BTCUSDT"
               ],
+              "tags": []
+            },
+            {
+              "title": "Here\u2019s what happened in crypto today",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-13T14:25:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+              "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-13T12:15:00+00:00",
+              "symbols": [],
               "tags": [
-                "security"
+                "liquidity"
               ]
             }
           ],
@@ -9689,7 +10065,49 @@
         "status": "ok",
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
-          "headlines": [],
+          "headlines": [
+            {
+              "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+              "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+              "published": "2026-12-13T19:30:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+              "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+              "published": "2026-12-13T17:56:09+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+              "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+              "published": "2026-12-13T17:32:11+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+              "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+              "published": "2026-12-13T15:31:17+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+              "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+              "published": "2026-12-13T15:29:42+00:00",
+              "symbols": [
+                "ETHUSDT"
+              ],
+              "tags": []
+            }
+          ],
           "note": "unverified headlines; not sentiment or confirmed events"
         }
       }
@@ -9699,14 +10117,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-13T08:07:05Z",
-          "market_cap_usd": 977425356416.0,
-          "volume_24h_usd": 9296058312.865328,
+          "asof": "2026-12-14T00:04:05Z",
+          "market_cap_usd": 957605127806.0,
+          "volume_24h_usd": 9170903118.97724,
           "circulating_supply": null,
           "total_supply": 20124391.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.009510760337701788,
+          "volume_to_cap": 0.0095769152155534,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9714,14 +10132,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-13T08:10:05Z",
-          "market_cap_usd": 182545961464.0,
-          "volume_24h_usd": 3582855607.458971,
+          "asof": "2026-12-14T00:02:06Z",
+          "market_cap_usd": 179613975520.0,
+          "volume_24h_usd": 4673796402.142867,
           "circulating_supply": null,
           "total_supply": 122299600.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.019627142549332968,
+          "volume_to_cap": 0.02602134042527465,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9729,14 +10147,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-13T08:09:05Z",
-          "market_cap_usd": 34605104664.0,
-          "volume_24h_usd": 1016302132.8460222,
+          "asof": "2026-12-14T00:06:05Z",
+          "market_cap_usd": 34184558482.0,
+          "volume_24h_usd": 983890145.1581362,
           "circulating_supply": null,
-          "total_supply": 639194736.0,
+          "total_supply": 639194502.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.029368561162113473,
+          "volume_to_cap": 0.028781712821483625,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9744,14 +10162,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-13T08:06:05Z",
-          "market_cap_usd": 60036120031.0,
-          "volume_24h_usd": 190611884.11261725,
+          "asof": "2026-12-14T00:07:05Z",
+          "market_cap_usd": 59068984557.0,
+          "volume_24h_usd": 196242740.11165348,
           "circulating_supply": null,
-          "total_supply": 131508646.0,
+          "total_supply": 131508607.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.003174953411616102,
+          "volume_to_cap": 0.0033222636478926508,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -9759,14 +10177,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-13T08:09:05Z",
-          "market_cap_usd": 50569671066.0,
-          "volume_24h_usd": 552199712.4886439,
+          "asof": "2026-12-14T00:03:05Z",
+          "market_cap_usd": 50095739778.0,
+          "volume_24h_usd": 547192400.2783382,
           "circulating_supply": null,
           "total_supply": 99985531706.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01091958284181741,
+          "volume_to_cap": 0.010922932822296453,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -9777,14 +10195,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797149294906,
-          "last_ms": 1797149460857,
+          "first_ms": 1797206781314,
+          "last_ms": 1797206845324,
           "threshold_usdt": 100000,
-          "large_count": 4,
-          "taker_buy_usdt": 607496.5302939999,
+          "large_count": 0,
+          "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 607496.5302939999,
-          "largest_usdt": 222795.2334705,
+          "net_taker_usdt": 0,
+          "largest_usdt": 53649.6573888,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9793,14 +10211,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797149161403,
-          "last_ms": 1797149460720,
+          "first_ms": 1797206683768,
+          "last_ms": 1797206845111,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 88072.510599,
+          "largest_usdt": 40435.470661,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9809,14 +10227,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797148754289,
-          "last_ms": 1797149460221,
+          "first_ms": 1797205566556,
+          "last_ms": 1797206844864,
           "threshold_usdt": 100000,
-          "large_count": 5,
-          "taker_buy_usdt": 115937.53709999999,
-          "taker_sell_usdt": 579916.3602499999,
-          "net_taker_usdt": -463978.82314999995,
-          "largest_usdt": 197790.48612,
+          "large_count": 0,
+          "taker_buy_usdt": 0,
+          "taker_sell_usdt": 0,
+          "net_taker_usdt": 0,
+          "largest_usdt": 47471.35338,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9825,14 +10243,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797148697572,
-          "last_ms": 1797149459021,
+          "first_ms": 1797206038228,
+          "last_ms": 1797206845400,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 9714.35088,
+          "largest_usdt": 6580.01828,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -9841,29 +10259,77 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797147718077,
-          "last_ms": 1797149457027,
+          "first_ms": 1797205179112,
+          "last_ms": 1797206844730,
           "threshold_usdt": 100000,
-          "large_count": 1,
-          "taker_buy_usdt": 143408.2611,
+          "large_count": 0,
+          "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
-          "net_taker_usdt": 143408.2611,
-          "largest_usdt": 143408.2611,
+          "net_taker_usdt": 0,
+          "largest_usdt": 32435.900980000002,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
-        "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-13T07:07:00+00:00",
+        "title": "Vitalik \u2018not selling,\u2019 OG Bitcoin devs back urgent fork and P-521: Hodler\u2019s Digest",
+        "url": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-13T23:16:27+00:00",
         "symbols": [
-          "SOLUSDT"
+          "BTCUSDT"
         ],
+        "tags": []
+      },
+      {
+        "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+        "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-13T12:15:00+00:00",
+        "symbols": [],
         "tags": [
-          "security"
+          "liquidity"
         ]
+      },
+      {
+        "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+        "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+        "published": "2026-12-13T19:30:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
+        "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+        "published": "2026-12-13T17:56:09+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
+        "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+        "published": "2026-12-13T17:32:11+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+        "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+        "published": "2026-12-13T15:31:17+00:00",
+        "symbols": [
+          "BTCUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
+        "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
+        "published": "2026-12-13T15:29:42+00:00",
+        "symbols": [
+          "ETHUSDT"
+        ],
+        "tags": []
       }
     ],
     "seen_news": [
@@ -10142,8 +10608,15 @@
       "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
       "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
       "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
+      "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+      "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+      "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out"
     ],
-    "observed_at": "2026-12-13T08:11:01.476990+00:00"
+    "observed_at": "2026-12-14T00:07:26.353857+00:00"
   }
 }

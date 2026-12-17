@@ -9,7 +9,7 @@
   "day": "2026-12-17",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1797498000000,
+  "last_bar": 1797519600000,
   "trades": [],
   "runs": [
     {
@@ -13097,6 +13097,455 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-17T16:55:08.062982+00:00",
+      "local_day": "2026-12-17",
+      "bar_open_ms": 1797519600000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 45786.26,
+          "ema50": 44950.30250263883,
+          "rsi14": 58.69091520931669,
+          "volume_ratio": 1.5869945264302212,
+          "breakout": -0.015599463876518671,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1479.3,
+          "ema50": 1400.901771713277,
+          "rsi14": 73.89167036351724,
+          "volume_ratio": 2.117385767217818,
+          "breakout": -0.018724537238348216,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 57.63,
+          "ema50": 55.77336265168691,
+          "rsi14": 65.08540470342717,
+          "volume_ratio": 1.8800640570316363,
+          "breakout": -0.013805004314063951,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 441.7,
+          "ema50": 433.3176682676399,
+          "rsi14": 64.4072511856246,
+          "volume_ratio": 1.3361849901285061,
+          "breakout": -0.010561797752808966,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7722,
+          "ema50": 0.7494547978582553,
+          "rsi14": 67.7359039795601,
+          "volume_ratio": 2.7026860260881804,
+          "breakout": -0.007615851297276377,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+                "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T14:00:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T13:20:38+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+                "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T13:13:17+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+                "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T13:00:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+                "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T12:30:46+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+                "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T11:39:11+00:00",
+                "symbols": [
+                  "SOLUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+                "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T10:51:54+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Zcash activates quantum-resistant payments in latest network upgrade",
+                "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T09:26:02+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
+                "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T08:17:35+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
+                "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-17T05:14:29+00:00",
+                "symbols": [],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+                "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+                "published": "2026-12-17T16:11:38+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+                "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+                "published": "2026-12-17T16:09:17+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+                "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+                "published": "2026-12-17T13:00:00+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitcoin's scariest signal is here and it has a bullish history",
+                "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+                "published": "2026-12-17T12:22:17+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+                "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+                "published": "2026-12-17T11:06:15+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
+                "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
+                "published": "2026-12-17T09:38:54+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Major privacy coin debuts quantum defenses on its mainnet",
+                "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+                "published": "2026-12-17T05:19:56+00:00",
+                "symbols": [],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-17T16:53:05Z",
+            "market_cap_usd": 919974877248.0,
+            "volume_24h_usd": 17469840741.67843,
+            "circulating_supply": null,
+            "total_supply": 20124391.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.0189894758799691,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-17T16:52:05Z",
+            "market_cap_usd": 180597974955.0,
+            "volume_24h_usd": 7598326043.494744,
+            "circulating_supply": null,
+            "total_supply": 122311402.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.04207315195747924,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-17T16:50:05Z",
+            "market_cap_usd": 34255543491.0,
+            "volume_24h_usd": 1429669315.4957287,
+            "circulating_supply": null,
+            "total_supply": 639435485.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.04173541476203253,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-17T16:53:05Z",
+            "market_cap_usd": 58020259758.0,
+            "volume_24h_usd": 373786050.6623801,
+            "circulating_supply": null,
+            "total_supply": 131508341.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.006442336732400468,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-17T16:52:05Z",
+            "market_cap_usd": 49162128026.0,
+            "volume_24h_usd": 1073898478.933333,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.021844019411962567,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797526443845,
+            "last_ms": 1797526507361,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 92364.01141600001,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797526442087,
+            "last_ms": 1797526506936,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 23798.942094,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797525730731,
+            "last_ms": 1797526507385,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 28845.0,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797525754003,
+            "last_ms": 1797526507153,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 18355.619,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797525766803,
+            "last_ms": 1797526507595,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 28506.455260000002,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+          "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T14:00:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+          "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T13:13:17+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+          "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T13:00:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+          "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T12:30:46+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+          "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T11:39:11+00:00",
+          "symbols": [
+            "SOLUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+          "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-17T10:51:54+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+          "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+          "published": "2026-12-17T16:11:38+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+          "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+          "published": "2026-12-17T16:09:17+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+          "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+          "published": "2026-12-17T13:00:00+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "Bitcoin's scariest signal is here and it has a bullish history",
+          "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+          "published": "2026-12-17T12:22:17+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        },
+        {
+          "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+          "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+          "published": "2026-12-17T11:06:15+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -13106,6 +13555,57 @@
         "data": {
           "source": "https://cointelegraph.com/rss",
           "headlines": [
+            {
+              "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+              "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T14:00:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Here\u2019s what happened in crypto today",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T13:20:38+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+              "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T13:13:17+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+              "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T13:00:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+              "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T12:30:46+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+              "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T11:39:11+00:00",
+              "symbols": [
+                "SOLUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+              "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-17T10:51:54+00:00",
+              "symbols": [],
+              "tags": []
+            },
             {
               "title": "Zcash activates quantum-resistant payments in latest network upgrade",
               "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -13123,32 +13623,9 @@
               "tags": []
             },
             {
-              "title": "Here\u2019s what happened in crypto today",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-17T06:00:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
               "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
               "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
               "published": "2026-12-17T05:14:29+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "SEC staff says certain DeFi lending activities don\u2019t require registration",
-              "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-17T00:44:15+00:00",
-              "symbols": [],
-              "tags": [
-                "regulatory"
-              ]
-            },
-            {
-              "title": "Robinhood joins crypto firms seeking US national bank charters",
-              "url": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-16T23:54:23+00:00",
               "symbols": [],
               "tags": []
             }
@@ -13161,6 +13638,45 @@
         "data": {
           "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
           "headlines": [
+            {
+              "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+              "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+              "published": "2026-12-17T16:11:38+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+              "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+              "published": "2026-12-17T16:09:17+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+              "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+              "published": "2026-12-17T13:00:00+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Bitcoin's scariest signal is here and it has a bullish history",
+              "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+              "published": "2026-12-17T12:22:17+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
+            {
+              "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+              "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+              "published": "2026-12-17T11:06:15+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": []
+            },
             {
               "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
               "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
@@ -13187,14 +13703,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-17T10:27:05Z",
-          "market_cap_usd": 909430423467.0,
-          "volume_24h_usd": 17679338050.955513,
+          "asof": "2026-12-17T16:53:05Z",
+          "market_cap_usd": 919974877248.0,
+          "volume_24h_usd": 17469840741.67843,
           "circulating_supply": null,
           "total_supply": 20124391.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01944001167627205,
+          "volume_to_cap": 0.0189894758799691,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -13202,14 +13718,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-17T10:26:05Z",
-          "market_cap_usd": 172719444539.0,
-          "volume_24h_usd": 6781408804.096118,
+          "asof": "2026-12-17T16:52:05Z",
+          "market_cap_usd": 180597974955.0,
+          "volume_24h_usd": 7598326043.494744,
           "circulating_supply": null,
           "total_supply": 122311402.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.03926256723553136,
+          "volume_to_cap": 0.04207315195747924,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -13217,14 +13733,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-17T10:27:05Z",
-          "market_cap_usd": 33680642689.0,
-          "volume_24h_usd": 1403228365.9656205,
+          "asof": "2026-12-17T16:50:05Z",
+          "market_cap_usd": 34255543491.0,
+          "volume_24h_usd": 1429669315.4957287,
           "circulating_supply": null,
-          "total_supply": 639374837.0,
+          "total_supply": 639435485.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.04166275504071396,
+          "volume_to_cap": 0.04173541476203253,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -13232,14 +13748,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-17T10:29:05Z",
-          "market_cap_usd": 57069948725.0,
-          "volume_24h_usd": 357395508.73725915,
+          "asof": "2026-12-17T16:53:05Z",
+          "market_cap_usd": 58020259758.0,
+          "volume_24h_usd": 373786050.6623801,
           "circulating_supply": null,
-          "total_supply": 131508366.0,
+          "total_supply": 131508341.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.0062624115970284526,
+          "volume_to_cap": 0.006442336732400468,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -13247,14 +13763,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-17T10:29:05Z",
-          "market_cap_usd": 48326117929.0,
-          "volume_24h_usd": 948921937.0040237,
+          "asof": "2026-12-17T16:52:05Z",
+          "market_cap_usd": 49162128026.0,
+          "volume_24h_usd": 1073898478.933333,
           "circulating_supply": null,
           "total_supply": 99985531706.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01963579897723557,
+          "volume_to_cap": 0.021844019411962567,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -13265,14 +13781,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797503424374,
-          "last_ms": 1797503427773,
+          "first_ms": 1797526443845,
+          "last_ms": 1797526507361,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 49308.3114322,
+          "largest_usdt": 92364.01141600001,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -13281,14 +13797,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797503423979,
-          "last_ms": 1797503427749,
+          "first_ms": 1797526442087,
+          "last_ms": 1797526506936,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 44047.434592,
+          "largest_usdt": 23798.942094,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -13297,14 +13813,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797502931948,
-          "last_ms": 1797503427804,
+          "first_ms": 1797525730731,
+          "last_ms": 1797526507385,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 36196.44234,
+          "largest_usdt": 28845.0,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -13313,14 +13829,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797502840568,
-          "last_ms": 1797503427819,
+          "first_ms": 1797525754003,
+          "last_ms": 1797526507153,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 28699.2192,
+          "largest_usdt": 18355.619,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -13329,56 +13845,100 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797502447415,
-          "last_ms": 1797503428353,
+          "first_ms": 1797525766803,
+          "last_ms": 1797526507595,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 27083.16844,
+          "largest_usdt": 28506.455260000002,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Zcash activates quantum-resistant payments in latest network upgrade",
-        "url": "https://cointelegraph.com/news/zcash-introduces-quantum-resistant-payments-nu8-mainnet-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-17T09:26:02+00:00",
+        "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+        "url": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T14:00:00+00:00",
         "symbols": [],
         "tags": []
       },
       {
-        "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
-        "url": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-17T08:17:35+00:00",
+        "title": "Crypto ETFs face uncertain 2027 recovery after billions in US outflows",
+        "url": "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T13:13:17+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Tokenized stocks find an unlikely growth engine in memecoins",
+        "url": "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T13:00:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Fireblocks claims its security tool prevented $500M in potential crypto theft",
+        "url": "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T12:30:46+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Solana co-founder eyes quantum-resistant block finality in Q1 2027",
+        "url": "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T11:39:11+00:00",
+        "symbols": [
+          "SOLUSDT"
+        ],
+        "tags": []
+      },
+      {
+        "title": "EU adopts 22nd Russia sanctions package targeting crypto firms",
+        "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-17T10:51:54+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+        "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+        "published": "2026-12-17T16:11:38+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package",
+        "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+        "published": "2026-12-17T16:09:17+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
+        "url": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+        "published": "2026-12-17T13:00:00+00:00",
+        "symbols": [],
+        "tags": []
+      },
+      {
+        "title": "Bitcoin's scariest signal is here and it has a bullish history",
+        "url": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+        "published": "2026-12-17T12:22:17+00:00",
         "symbols": [
           "BTCUSDT"
         ],
         "tags": []
       },
       {
-        "title": "Justin Drake urges Tornado Cash users to exit \u2018over the coming days\u2019",
-        "url": "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-17T05:14:29+00:00",
-        "symbols": [],
-        "tags": []
-      },
-      {
-        "title": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-        "url": "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-        "published": "2026-12-17T09:38:54+00:00",
+        "title": "Live updates: Bitcoin reclaims $45,000 as markets go to risk-on mode on Thursday",
+        "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally",
+        "published": "2026-12-17T11:06:15+00:00",
         "symbols": [
           "BTCUSDT"
         ],
-        "tags": []
-      },
-      {
-        "title": "Major privacy coin debuts quantum defenses on its mainnet",
-        "url": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
-        "published": "2026-12-17T05:19:56+00:00",
-        "symbols": [],
         "tags": []
       }
     ],
@@ -13739,8 +14299,19 @@
       "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "https://www.coindesk.com/markets/2026/12/17/nobody-is-leaving-bitcoin-futures-even-at-bear-market-depths-here-s-why-that-matters",
-      "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch"
+      "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
+      "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/tokenized-stocks-find-unlikely-growth-engine-memecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/fireblocks-api-system-prevented-500m-crypto-theft?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/solana-founder-q1-2027-quantum-resistant-consensus-finality?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+      "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
+      "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
+      "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
     ],
-    "observed_at": "2026-12-17T10:30:28.871508+00:00"
+    "observed_at": "2026-12-17T16:55:08.062901+00:00"
   }
 }

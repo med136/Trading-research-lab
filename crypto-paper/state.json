@@ -9,7 +9,7 @@
   "day": "2026-12-18",
   "day_start_equity": 100.0,
   "started_at": "2026-12-02T21:37:13.641336+00:00",
-  "last_bar": 1797595200000,
+  "last_bar": 1797613200000,
   "trades": [],
   "runs": [
     {
@@ -15151,6 +15151,361 @@
       "alerts": [],
       "alert_mode": "sampled hourly; not continuous",
       "context_policy": "advisory only; no inferred sentiment or wallet identity"
+    },
+    {
+      "at": "2026-12-18T18:22:53.161665+00:00",
+      "local_day": "2026-12-18",
+      "bar_open_ms": 1797613200000,
+      "action": "WAIT",
+      "equity": 100.0,
+      "data_errors": {},
+      "missed_bar_gap": true,
+      "marks": {
+        "BTCUSDT": {
+          "quote": 45919.27,
+          "ema50": 45015.18426311613,
+          "rsi14": 59.72639448914096,
+          "volume_ratio": 0.8578424860630293,
+          "breakout": -0.012247101644735636,
+          "signal": false
+        },
+        "ETHUSDT": {
+          "quote": 1506.36,
+          "ema50": 1436.4608998474807,
+          "rsi14": 67.21288941297752,
+          "volume_ratio": 0.9347412710202218,
+          "breakout": -0.010056035937096919,
+          "signal": false
+        },
+        "SOLUSDT": {
+          "quote": 57.63,
+          "ema50": 56.030227187283366,
+          "rsi14": 63.1196577489993,
+          "volume_ratio": 1.85937626140722,
+          "breakout": -0.013583218707015066,
+          "signal": false
+        },
+        "BNBUSDT": {
+          "quote": 444.4,
+          "ema50": 435.71895663167356,
+          "rsi14": 61.869655542402086,
+          "volume_ratio": 0.9896130025668032,
+          "breakout": -0.011835640911121104,
+          "signal": false
+        },
+        "XRPUSDT": {
+          "quote": 0.7689,
+          "ema50": 0.7596864419985585,
+          "rsi14": 52.785038951527675,
+          "volume_ratio": 1.036197627480768,
+          "breakout": -0.03407800075728895,
+          "signal": false
+        }
+      },
+      "monte_carlo": null,
+      "news": {
+        "https://cointelegraph.com/rss": {
+          "status": "ok",
+          "data": {
+            "source": "https://cointelegraph.com/rss",
+            "headlines": [
+              {
+                "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+                "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T17:40:44+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": [
+                  "macro"
+                ]
+              },
+              {
+                "title": "Here\u2019s what happened in crypto today",
+                "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T14:43:56+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Bitget secures Dubai license for spot and margin crypto trading",
+                "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T14:35:31+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+                "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T13:51:47+00:00",
+                "symbols": [],
+                "tags": []
+              },
+              {
+                "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+                "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T12:00:07+00:00",
+                "symbols": [
+                  "ETHUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "OKX credits regulated derivatives for its European volume surge",
+                "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T11:03:17+00:00",
+                "symbols": [],
+                "tags": [
+                  "regulatory"
+                ]
+              },
+              {
+                "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
+                "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T09:54:19+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+                "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+                "published": "2026-12-18T07:24:15+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        },
+        "https://www.coindesk.com/arc/outboundfeeds/rss/": {
+          "status": "ok",
+          "data": {
+            "source": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+            "headlines": [
+              {
+                "title": "Bitcoin\u2019s year in summary: More pain, less gain",
+                "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
+                "published": "2026-12-18T12:22:40+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+                "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
+                "published": "2026-12-18T10:37:46+00:00",
+                "symbols": [
+                  "BTCUSDT"
+                ],
+                "tags": []
+              },
+              {
+                "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+                "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+                "published": "2026-12-18T07:52:10+00:00",
+                "symbols": [],
+                "tags": []
+              }
+            ],
+            "note": "unverified headlines; not sentiment or confirmed events"
+          }
+        }
+      },
+      "fundamentals": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
+            "asof": "2026-12-18T18:20:05Z",
+            "market_cap_usd": 923292674445.0,
+            "volume_24h_usd": 14607830775.849663,
+            "circulating_supply": null,
+            "total_supply": 20124391.0,
+            "max_supply": 21000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.015821452048918907,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
+            "asof": "2026-12-18T18:22:05Z",
+            "market_cap_usd": 183951331567.0,
+            "volume_24h_usd": 6721799276.561509,
+            "circulating_supply": null,
+            "total_supply": 122314364.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.03654118303630354,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
+            "asof": "2026-12-18T18:19:05Z",
+            "market_cap_usd": 34320456252.0,
+            "volume_24h_usd": 1815676106.0725207,
+            "circulating_supply": null,
+            "total_supply": 639495761.0,
+            "max_supply": null,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.05290361214142407,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
+            "asof": "2026-12-18T18:18:05Z",
+            "market_cap_usd": 58398560288.0,
+            "volume_24h_usd": 300333394.6411597,
+            "circulating_supply": null,
+            "total_supply": 131508280.0,
+            "max_supply": 200000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.005142821897663692,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
+            "asof": "2026-12-18T18:17:05Z",
+            "market_cap_usd": 48886798542.0,
+            "volume_24h_usd": 1426623247.887832,
+            "circulating_supply": null,
+            "total_supply": 99985531706.0,
+            "max_supply": 100000000000.0,
+            "circulating_to_max": null,
+            "volume_to_cap": 0.02918217781559536,
+            "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
+          }
+        }
+      },
+      "whales": {
+        "BTCUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797618077819,
+            "last_ms": 1797618172457,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 34072.9668954,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "ETHUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797618028101,
+            "last_ms": 1797618172348,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 36606.31387399999,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "SOLUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797617454518,
+            "last_ms": 1797618172021,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 36378.5202,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "BNBUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797617259197,
+            "last_ms": 1797618171651,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 16888.428,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        },
+        "XRPUSDT": {
+          "status": "ok",
+          "data": {
+            "source": "https://data-api.binance.vision/api/v3/aggTrades",
+            "sample_count": 1000,
+            "first_ms": 1797617289207,
+            "last_ms": 1797618171659,
+            "threshold_usdt": 100000,
+            "large_count": 0,
+            "taker_buy_usdt": 0,
+            "taker_sell_usdt": 0,
+            "net_taker_usdt": 0,
+            "largest_usdt": 99590.50335,
+            "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
+          }
+        }
+      },
+      "fresh_news": [
+        {
+          "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+          "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-18T17:40:44+00:00",
+          "symbols": [
+            "BTCUSDT"
+          ],
+          "tags": [
+            "macro"
+          ]
+        },
+        {
+          "title": "Bitget secures Dubai license for spot and margin crypto trading",
+          "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-18T14:35:31+00:00",
+          "symbols": [],
+          "tags": []
+        },
+        {
+          "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+          "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "published": "2026-12-18T13:51:47+00:00",
+          "symbols": [],
+          "tags": []
+        }
+      ],
+      "risk_checks": {},
+      "alerts": [],
+      "alert_mode": "sampled hourly; not continuous",
+      "context_policy": "advisory only; no inferred sentiment or wallet identity"
     }
   ],
   "latest_skill_context": {
@@ -15160,6 +15515,38 @@
         "data": {
           "source": "https://cointelegraph.com/rss",
           "headlines": [
+            {
+              "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+              "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-18T17:40:44+00:00",
+              "symbols": [
+                "BTCUSDT"
+              ],
+              "tags": [
+                "macro"
+              ]
+            },
+            {
+              "title": "Here\u2019s what happened in crypto today",
+              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-18T14:43:56+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "Bitget secures Dubai license for spot and margin crypto trading",
+              "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-18T14:35:31+00:00",
+              "symbols": [],
+              "tags": []
+            },
+            {
+              "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+              "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+              "published": "2026-12-18T13:51:47+00:00",
+              "symbols": [],
+              "tags": []
+            },
             {
               "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
               "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -15195,29 +15582,6 @@
                 "BTCUSDT"
               ],
               "tags": []
-            },
-            {
-              "title": "Here\u2019s what happened in crypto today",
-              "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-18T06:00:00+00:00",
-              "symbols": [],
-              "tags": []
-            },
-            {
-              "title": "Crypto firms make case for flexibility in Ethereum\u2019s quantum upgrade",
-              "url": "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-18T04:43:46+00:00",
-              "symbols": [
-                "ETHUSDT"
-              ],
-              "tags": []
-            },
-            {
-              "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-              "url": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-              "published": "2026-12-18T01:45:14+00:00",
-              "symbols": [],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -15238,7 +15602,7 @@
               "tags": []
             },
             {
-              "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday\u2019s gains",
+              "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
               "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
               "published": "2026-12-18T10:37:46+00:00",
               "symbols": [
@@ -15252,15 +15616,6 @@
               "published": "2026-12-18T07:52:10+00:00",
               "symbols": [],
               "tags": []
-            },
-            {
-              "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-              "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-              "published": "2026-12-18T05:30:56+00:00",
-              "symbols": [
-                "BTCUSDT"
-              ],
-              "tags": []
             }
           ],
           "note": "unverified headlines; not sentiment or confirmed events"
@@ -15272,14 +15627,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/btc-bitcoin",
-          "asof": "2026-12-18T13:19:05Z",
-          "market_cap_usd": 884115570587.0,
-          "volume_24h_usd": 13989262417.657839,
+          "asof": "2026-12-18T18:20:05Z",
+          "market_cap_usd": 923292674445.0,
+          "volume_24h_usd": 14607830775.849663,
           "circulating_supply": null,
           "total_supply": 20124391.0,
           "max_supply": 21000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.01582288886550183,
+          "volume_to_cap": 0.015821452048918907,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -15287,14 +15642,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/eth-ethereum",
-          "asof": "2026-12-18T13:17:05Z",
-          "market_cap_usd": 174506687901.0,
-          "volume_24h_usd": 7006503316.462253,
+          "asof": "2026-12-18T18:22:05Z",
+          "market_cap_usd": 183951331567.0,
+          "volume_24h_usd": 6721799276.561509,
           "circulating_supply": null,
           "total_supply": 122314364.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.040150342664443534,
+          "volume_to_cap": 0.03654118303630354,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -15302,14 +15657,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/sol-solana",
-          "asof": "2026-12-18T13:17:05Z",
-          "market_cap_usd": 32737077850.0,
-          "volume_24h_usd": 1570405446.2789154,
+          "asof": "2026-12-18T18:19:05Z",
+          "market_cap_usd": 34320456252.0,
+          "volume_24h_usd": 1815676106.0725207,
           "circulating_supply": null,
-          "total_supply": 639495843.0,
+          "total_supply": 639495761.0,
           "max_supply": null,
           "circulating_to_max": null,
-          "volume_to_cap": 0.04797023892830176,
+          "volume_to_cap": 0.05290361214142407,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -15317,14 +15672,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/bnb-binance-coin",
-          "asof": "2026-12-18T13:19:05Z",
-          "market_cap_usd": 56609757883.0,
-          "volume_24h_usd": 305296380.86421853,
+          "asof": "2026-12-18T18:18:05Z",
+          "market_cap_usd": 58398560288.0,
+          "volume_24h_usd": 300333394.6411597,
           "circulating_supply": null,
-          "total_supply": 131508296.0,
+          "total_supply": 131508280.0,
           "max_supply": 200000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.005392999233368908,
+          "volume_to_cap": 0.005142821897663692,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       },
@@ -15332,14 +15687,14 @@
         "status": "ok",
         "data": {
           "source": "https://api.coinpaprika.com/v1/tickers/xrp-xrp",
-          "asof": "2026-12-18T13:19:05Z",
-          "market_cap_usd": 47935043288.0,
-          "volume_24h_usd": 1392303141.9337456,
+          "asof": "2026-12-18T18:17:05Z",
+          "market_cap_usd": 48886798542.0,
+          "volume_24h_usd": 1426623247.887832,
           "circulating_supply": null,
           "total_supply": 99985531706.0,
           "max_supply": 100000000000.0,
           "circulating_to_max": null,
-          "volume_to_cap": 0.02904562187559958,
+          "volume_to_cap": 0.02918217781559536,
           "note": "market/token supply metrics; missing supply remains null; not earnings or intrinsic valuation"
         }
       }
@@ -15350,14 +15705,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797600025029,
-          "last_ms": 1797600069870,
+          "first_ms": 1797618077819,
+          "last_ms": 1797618172457,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 76085.0300756,
+          "largest_usdt": 34072.9668954,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -15366,14 +15721,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797600003729,
-          "last_ms": 1797600069194,
+          "first_ms": 1797618028101,
+          "last_ms": 1797618172348,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 35274.134331,
+          "largest_usdt": 36606.31387399999,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -15382,14 +15737,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797599722745,
-          "last_ms": 1797600069316,
+          "first_ms": 1797617454518,
+          "last_ms": 1797618172021,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 72305.00368,
+          "largest_usdt": 36378.5202,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -15398,14 +15753,14 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797599760491,
-          "last_ms": 1797600070017,
+          "first_ms": 1797617259197,
+          "last_ms": 1797618171651,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 24739.312,
+          "largest_usdt": 16888.428,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       },
@@ -15414,77 +15769,41 @@
         "data": {
           "source": "https://data-api.binance.vision/api/v3/aggTrades",
           "sample_count": 1000,
-          "first_ms": 1797599735447,
-          "last_ms": 1797600069312,
+          "first_ms": 1797617289207,
+          "last_ms": 1797618171659,
           "threshold_usdt": 100000,
           "large_count": 0,
           "taker_buy_usdt": 0,
           "taker_sell_usdt": 0,
           "net_taker_usdt": 0,
-          "largest_usdt": 55903.66733999999,
+          "largest_usdt": 99590.50335,
           "note": "exchange aggregate-print proxy only; no wallet identity, no full-hour coverage"
         }
       }
     },
     "fresh_news": [
       {
-        "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
-        "url": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-18T12:00:07+00:00",
+        "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
+        "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-18T17:40:44+00:00",
         "symbols": [
-          "ETHUSDT"
+          "BTCUSDT"
         ],
-        "tags": []
-      },
-      {
-        "title": "OKX credits regulated derivatives for its European volume surge",
-        "url": "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-18T11:03:17+00:00",
-        "symbols": [],
         "tags": [
-          "regulatory"
+          "macro"
         ]
       },
       {
-        "title": "Bitcoin developers unveil \u2018Waystone\u2019 to protect BTC from quantum theft",
-        "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-18T09:54:19+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
+        "title": "Bitget secures Dubai license for spot and margin crypto trading",
+        "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-18T14:35:31+00:00",
+        "symbols": [],
         "tags": []
       },
       {
-        "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-        "url": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "2026-12-18T07:24:15+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "Bitcoin\u2019s year in summary: More pain, less gain",
-        "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-        "published": "2026-12-18T12:22:40+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "Live updates: Bitcoin slips to $44,000 as tech stocks hold most of Thursday\u2019s gains",
-        "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-        "published": "2026-12-18T10:37:46+00:00",
-        "symbols": [
-          "BTCUSDT"
-        ],
-        "tags": []
-      },
-      {
-        "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-        "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-        "published": "2026-12-18T07:52:10+00:00",
+        "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
+        "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "2026-12-18T13:51:47+00:00",
         "symbols": [],
         "tags": []
       }
@@ -15878,8 +16197,11 @@
       "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
       "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+      "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
+      "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
     ],
-    "observed_at": "2026-12-18T13:21:10.704749+00:00"
+    "observed_at": "2026-12-18T18:22:53.161604+00:00"
   }
 }
